@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zitro Digital Solutions | Web Design, Product Photography, Graphic Design &amp; Content</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        zitro: {
+                            white: '#FFFFFF',
+                            offwhite: '#F8FAFC',
+                            navy: '#0F172A',
+                            slate: '#090D16',
+                            gold: '#BA9731',
+                            blue: '#2563EB',
+                            blueHover: '#1D4ED8',
+                            teal: '#0D9488',
+                            tealLight: '#CCFBF1',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(15, 23, 42, 0.06)',
+                        'card-hover': '0 20px 40px -12px rgba(37, 99, 235, 0.12)',
+                        'glow': '0 0 30px rgba(37, 99, 235, 0.25)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #0F172A;
+            background-color: #FFFFFF;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Plus Jakarta Sans', 'sans-serif';
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        @keyframes floatDelayed {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        .animate-float {
+            animation: floatSlow 5s ease-in-out infinite;
+        }
+        .animate-float-delayed {
+            animation: floatDelayed 6s ease-in-out 1.5s infinite;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-zitro-blue selection:text-white">
+
+    <!-- =========================================================
+         1. NAVIGATION BAR (Sticky Top)
+    ========================================================== -->
+    <header id="navbar" class="sticky top-0 z-50 w-full bg-zitro-slate/95 backdrop-blur-md border-b border-slate-800/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Brand Logo (Gold "Z" PNG on the left of ZITRO DIGITAL) -->
+                <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+                    <img src="logo.png" alt="Zitro Digital Solutions Logo" onerror="this.src='https://placehold.co/80x80/090D16/BA9731?text=Z'" class="h-10 w-10 object-contain rounded-xl group-hover:scale-105 transition-transform">
+                    <div class="flex flex-col leading-none">
+                        <span class="font-heading font-extrabold text-lg sm:text-xl tracking-tight text-[#BA9731] flex items-center">
+                            ZITRO DIGITAL
+                            <span class="w-2 h-2 rounded-full bg-zitro-teal ml-1.5 inline-block"></span>
+                        </span>
+                        <span class="text-[10px] font-bold tracking-[0.22em] uppercase text-white mt-0.5">SOLUTIONS</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-sm font-medium text-[#BA9731] transition-colors">Home</a>
+                    <a href="#services" class="nav-link text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Services</a>
+                    <a href="#portfolio" class="nav-link text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Portfolio</a>
+                    <a href="#why-work-with-me" class="nav-link text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Why Work With Me</a>
+                </nav>
+
+                <!-- Desktop CTA Button -->
+                <div class="hidden md:flex items-center">
+                    <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm hover:shadow-md transition-all duration-200">
+                        Start a Project
+                        <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="p-2.5 rounded-xl text-white hover:text-[#BA9731] hover:bg-slate-800/80 focus:outline-none transition-colors">
+                        <svg id="hamburger-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                        <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-zitro-slate border-b border-slate-800/80 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-[#BA9731] bg-slate-800/60">Home</a>
+            <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Services</a>
+            <a href="#portfolio" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Portfolio</a>
+            <a href="#why-work-with-me" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Why Work With Me</a>
+            <div class="pt-2">
+                <a href="#contact" class="mobile-nav-link w-full flex items-center justify-center px-5 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm">
+                    Start a Project
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================
+         2. HERO SECTION (Light Mode + Touch of Green/Teal & Gold)
+    ========================================================== -->
+    <section id="home" class="relative bg-zitro-offwhite pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden border-b border-slate-200/60">
+        <!-- Subtle Ambient Background Shapes -->
+        <div class="absolute top-0 right-0 -translate-y-12 translate-x-1/4 w-[500px] h-[500px] bg-blue-100/50 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 translate-y-1/3 -translate-x-1/4 w-[400px] h-[400px] bg-teal-100/50 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                
+                <!-- Left Column: Copy & CTAs -->
+                <div class="lg:col-span-6 text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200/90 shadow-xs mb-6">
+                        <span class="w-2 h-2 rounded-full bg-zitro-teal animate-pulse"></span>
+                        <span class="text-xs font-bold tracking-widest uppercase text-slate-700">
+                            Hands-On Creative &amp; Digital Studio
+                        </span>
+                    </div>
+
+                    <h1 class="font-heading text-4xl sm:text-5xl lg:text-[3.35rem] font-extrabold text-zitro-navy leading-[1.12] tracking-tight mb-6">
+                        Clean Websites, Product Visuals &amp; Brand Design Built to <span class="text-transparent bg-clip-text bg-gradient-to-r from-zitro-blue to-zitro-teal">Convert.</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-8 max-w-xl">
+                        Zitro Digital Solutions helps businesses and creators stand out online with custom websites, commercial product photography and image manipulation, print &amp; digital design, and scroll-stopping short-form content.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                        <a href="#portfolio" class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-md hover:shadow-lg transition-all duration-200">
+                            View Recent Work
+                        </a>
+                        <a href="#services" class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl text-base font-semibold text-zitro-navy bg-white border border-slate-300 hover:border-zitro-blue hover:text-zitro-blue shadow-xs transition-all duration-200">
+                            Explore Services
+                        </a>
+                    </div>
+
+                    <!-- Trust Micro-Indicators -->
+                    <div class="mt-10 pt-8 border-t border-slate-200/80 flex flex-wrap items-center gap-6 sm:gap-8 text-sm text-slate-500">
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-zitro-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span class="font-medium text-slate-700">Live Web &amp; Product Showcase</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-[#BA9731]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                            <span class="font-medium text-slate-700">Direct Creator-to-Client Craft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Studio Workflow & Live Showcase Card -->
+                <div class="lg:col-span-6 relative">
+                    <div class="relative mx-auto max-w-lg lg:max-w-none">
+                        
+                        <div class="bg-white rounded-2xl border border-slate-200/90 shadow-soft overflow-hidden">
+                            <!-- Browser Header Bar -->
+                            <div class="bg-slate-50 px-4 py-3 border-b border-slate-200/80 flex items-center justify-between">
+                                <div class="flex items-center gap-1.5">
+                                    <span class="w-3 h-3 rounded-full bg-rose-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+                                </div>
+                                <div class="px-3 py-1 rounded-md bg-white border border-slate-200 text-[11px] font-medium text-slate-500 flex items-center gap-1.5">
+                                    <svg class="w-3 h-3 text-zitro-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                                    zitrodigital.solutions/growth-hub
+                                </div>
+                                <span class="text-[11px] font-semibold text-zitro-teal">STUDIO</span>
+                            </div>
+
+                            <!-- Inner Studio Overview -->
+                            <div class="p-6 space-y-5">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <!-- Active Web Builds -->
+                                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Web Builds</span>
+                                            <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-teal-100 text-zitro-teal">Netlify Ready</span>
+                                        </div>
+                                        <div class="font-heading text-lg font-extrabold text-zitro-navy">Lumière &amp; Z Creations</div>
+                                        <p class="text-xs text-slate-500 mt-1">Responsive café, invitation &amp; print brand sites.</p>
+                                    </div>
+
+                                    <!-- Creative Toolkit -->
+                                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70 flex flex-col justify-between">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Toolkit</span>
+                                            <span class="text-[11px] font-semibold text-[#BA9731]">Hands-On</span>
+                                        </div>
+                                        <div class="flex flex-wrap gap-1.5 my-1">
+                                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-white border border-slate-200 text-slate-700">Photoshop</span>
+                                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-white border border-slate-200 text-slate-700">Lightroom</span>
+                                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-white border border-slate-200 text-slate-700">Canva</span>
+                                            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-white border border-slate-200 text-slate-700">CapCut</span>
+                                        </div>
+                                        <div class="mt-2 text-xs text-slate-600 font-medium">
+                                            Product shots, edits &amp; short videos
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Bottom Highlight Bar -->
+                                <div class="p-4 rounded-xl bg-gradient-to-r from-zitro-slate to-zitro-navy text-white flex items-center justify-between gap-4">
+                                    <div class="space-y-1">
+                                        <div class="flex items-center gap-2">
+                                            <span class="w-2 h-2 rounded-full bg-zitro-teal"></span>
+                                            <span class="text-xs font-semibold text-teal-300 uppercase tracking-wider">Proven Channels</span>
+                                        </div>
+                                        <p class="font-heading font-bold text-sm sm:text-base">Z Creations &bull; #TheCalmCollectivePH</p>
+                                        <p class="text-xs text-slate-300">FB &bull; TikTok &bull; IG &bull; Pinterest &bull; Payhip</p>
+                                    </div>
+                                    <div class="shrink-0 w-12 h-12 rounded-xl bg-white/10 backdrop-blur-xs border border-white/15 flex items-center justify-center">
+                                        <svg class="w-6 h-6 text-[#BA9731]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badge 1 -->
+                        <div class="hidden sm:flex items-center gap-3 bg-white px-4 py-3 rounded-2xl border border-slate-200/90 shadow-lg absolute -bottom-6 -left-6 animate-float">
+                            <div class="w-10 h-10 rounded-xl bg-teal-50 text-zitro-teal flex items-center justify-center">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs text-slate-500 font-medium">Commercial Focus</div>
+                                <div class="font-heading font-bold text-sm text-zitro-navy">Product &amp; Brand Edits</div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badge 2 -->
+                        <div class="hidden sm:flex items-center gap-2.5 bg-zitro-slate text-white border border-[#BA9731]/40 px-4 py-2.5 rounded-2xl shadow-lg absolute -top-5 -right-4 animate-float-delayed">
+                            <span class="w-2.5 h-2.5 rounded-full bg-zitro-teal"></span>
+                            <span class="font-heading font-bold text-xs tracking-wide text-[#BA9731]">Practical &amp; Launch-Ready</span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         3. THE 4 CORE CAPABILITIES (#services)
+    ========================================================== -->
+    <section id="services" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span class="text-xs font-bold tracking-widest uppercase text-zitro-blue bg-blue-50 px-3.5 py-1.5 rounded-full">
+                    What I Actually Build &amp; Create
+                </span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-zitro-navy mt-4 mb-4 tracking-tight">
+                    Focused Creative &amp; Web Solutions You Can Launch Fast
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                    No bloated agency promises—just hands-on execution in web design, commercial product visuals, print &amp; digital graphics, and engaging short-form content.
+                </p>
+            </div>
+
+            <!-- 2x2 Responsive Grid of Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Card 1: Web Design & Development -->
+                <div class="group bg-white rounded-2xl p-8 border border-slate-200/90 hover:border-zitro-blue/50 shadow-xs hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-blue-50 text-zitro-blue group-hover:bg-zitro-blue group-hover:text-white flex items-center justify-center transition-colors duration-300">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold text-slate-400 group-hover:text-zitro-blue transition-colors">01</span>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-zitro-navy mb-3">Web Design &amp; Development</h3>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Clean, mobile-friendly websites and landing pages for cafés, shops, invitations, and local businesses—ready to deploy fast.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+                        <span class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 text-slate-700">Business &amp; Café Sites</span>
+                        <span class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 text-slate-700">Responsive Layout</span>
+                        <span class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 text-slate-700">Fast Deployment</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Product Photography & Image Manipulation -->
+                <div class="group bg-white rounded-2xl p-8 border border-slate-200/90 hover:border-zitro-teal/50 shadow-xs hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-teal-50 text-zitro-teal group-hover:bg-zitro-teal group-hover:text-white flex items-center justify-center transition-colors duration-300">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold text-slate-400 group-hover:text-zitro-teal transition-colors">02</span>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-zitro-navy mb-3">Product Photography &amp; Image Manipulation</h3>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Appetizing commercial product shots, color &amp; lighting enhancement, and realistic branding/packaging edits crafted in Lightroom, Photoshop, and Canva.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+                        <span class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 text-slate-700">Lightroom &amp; Photoshop</span>
+                        <span class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 text-slate-700">Brand Mockup Edits</span>
+                        <span class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 text-slate-700">Food &amp; Retail Visuals</span>
+                    </div>
+                </div>
+
+                <!-- Card 3: Graphic Design & Print Collaterals -->
+                <div class="group bg-white rounded-2xl p-8 border border-slate-200/90 hover:border-zitro-blue/50 shadow-xs hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-blue-50 text-zitro-blue group-hover:bg-zitro-blue group-hover:text-white flex items-center justify-center transition-colors duration-300">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold text-slate-400 group-hover:text-zitro-blue transition-colors">03</span>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-zitro-navy mb-3">Graphic Design &amp; Print Collaterals</h3>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Event invitations, printing layouts, brand graphics, and visual assets shaped by hands-on transactions across Facebook, TikTok, Instagram, Pinterest, and Payhip.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+                        <span class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 text-slate-700">Invitations &amp; Printing</span>
+                        <span class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 text-slate-700">Canva &amp; Photoshop</span>
+                        <span class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 text-slate-700">Digital &amp; Print Assets</span>
+                    </div>
+                </div>
+
+                <!-- Card 4: Content Creation & Short-Form Video -->
+                <div class="group bg-white rounded-2xl p-8 border border-slate-200/90 hover:border-zitro-teal/50 shadow-xs hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-teal-50 text-zitro-teal group-hover:bg-zitro-teal group-hover:text-white flex items-center justify-center transition-colors duration-300">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold text-slate-400 group-hover:text-zitro-teal transition-colors">04</span>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-zitro-navy mb-3">Content Creation &amp; Video Edits</h3>
+                        <p class="text-slate-600 leading-relaxed mb-4">
+                            Thoughtful storytelling, calm brand messaging, and clean short-form video edits in CapCut and Canva—inspired by growing #TheCalmCollectivePH on TikTok.
+                        </p>
+                        <a href="https://www.facebook.com/share/r/19peZWLP5W/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-zitro-teal hover:text-zitro-navy mb-6 transition-colors">
+                            <span>&#9654; Watch 22s Sample Reel on Facebook</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+                        <span class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 text-slate-700">CapCut Video Edits</span>
+                        <span class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 text-slate-700">Storytelling Copy</span>
+                        <span class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 text-slate-700">TikTok &amp; Social Reels</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         4. PORTFOLIO SHOWCASE (#portfolio)
+    ========================================================== -->
+    <section id="portfolio" class="py-20 lg:py-28 bg-zitro-offwhite border-y border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Section Header -->
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span class="text-xs font-bold tracking-widest uppercase text-[#9A7A1E] bg-[#BA9731]/15 px-3.5 py-1.5 rounded-full">
+                    Selected Work &amp; Product Visuals
+                </span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-zitro-navy mt-4 mb-4 tracking-tight">
+                    Real Projects &amp; Commercial Product Edits
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                    Click any website preview box or link to open the project in a new tab, and browse recent product photography, image manipulation edits, and short-form video work.
+                </p>
+            </div>
+
+            <!-- Part A: Web & Brand Projects (Lightweight .jpg Screenshot Previews) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-14">
+                <!-- Project 1: Lumiere Pastries and Cafe -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 shadow-xs flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-teal-50 text-zitro-teal">Live on Netlify</span>
+                            <span class="text-xs font-medium text-slate-400">Café Website &amp; Visuals</span>
+                        </div>
+
+                        <!-- Rectangular Screenshot Preview Box -->
+                        <div class="mb-5 rounded-xl border border-slate-200 overflow-hidden bg-slate-900 shadow-xs">
+                            <div class="bg-slate-800 px-3 py-2 flex items-center justify-between gap-2 border-b border-slate-700/80">
+                                <div class="flex items-center gap-1.5">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                                </div>
+                                <span class="text-[10px] text-slate-300 truncate font-mono">lumierepastriesandcafe.netlify.app</span>
+                                <a href="https://lumierepastriesandcafe.netlify.app" target="_blank" rel="noopener noreferrer" class="text-[10px] font-semibold text-[#BA9731] hover:underline shrink-0">
+                                    Open &#8599;
+                                </a>
+                            </div>
+
+                            <a href="https://lumierepastriesandcafe.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Open Lumiere Pastries and Cafe in a new tab" class="block relative aspect-[16/10] w-full bg-slate-100 overflow-hidden group">
+                                <img src="screenshots/lumiere-preview.jpg" alt="Lumiere Pastries and Cafe website screenshot preview" onerror="this.src='https://placehold.co/960x600/090D16/BA9731?text=Lumiere+Pastries+and+Cafe+Preview'" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                                <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-zitro-slate/90 text-white text-xs font-semibold border border-[#BA9731]/50 shadow-sm group-hover:bg-zitro-blue transition-colors">
+                                    Visit Live Site &#8599;
+                                </span>
+                            </a>
+                        </div>
+
+                        <h3 class="font-heading text-2xl font-bold text-zitro-navy mb-2">Lumière Pastries and Cafe</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                            A warm, inviting café web presence paired with pastry, coffee, and dessert photography and branded mockups.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-slate-500">Status: Live on Netlify</span>
+                        <a href="https://lumierepastriesandcafe.netlify.app" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-zitro-blue hover:text-zitro-blueHover inline-flex items-center gap-1">
+                            Open Live Website
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Z Creations Invitations and Printing -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 shadow-xs flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span id="zcreations-status-badge" class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#BA9731]/15 text-[#9A7A1E]">Preview Ready &bull; Going Live Soon</span>
+                            <span class="text-xs font-medium text-slate-400">Invitations &amp; Printing</span>
+                        </div>
+
+                        <!-- Rectangular Screenshot Preview Box -->
+                        <div class="mb-5 rounded-xl border border-slate-200 overflow-hidden bg-slate-900 shadow-xs">
+                            <div class="bg-slate-800 px-3 py-2 flex items-center justify-between gap-2 border-b border-slate-700/80">
+                                <div class="flex items-center gap-1.5">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                                </div>
+                                <span id="zcreations-bar-label" class="text-[10px] text-slate-300 truncate font-mono">zcreations &bull; preview</span>
+                                <a data-zcreations-link href="#contact" class="text-[10px] font-semibold text-[#BA9731] hover:underline shrink-0">
+                                    Preview &#8599;
+                                </a>
+                            </div>
+
+                            <a data-zcreations-link href="#contact" aria-label="Preview Z Creations Invitations and Printing" class="block relative aspect-[16/10] w-full bg-slate-100 overflow-hidden group">
+                                <img src="screenshots/zcreations-preview.jpg" alt="Z Creations Invitations and Printing screenshot preview" onerror="this.src='https://placehold.co/960x600/090D16/BA9731?text=Z+Creations+Invitations+%26+Printing'" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                                <span id="zcreations-overlay-cta" class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-zitro-slate/90 text-white text-xs font-semibold border border-[#BA9731]/50 shadow-sm group-hover:bg-zitro-blue transition-colors">
+                                    Preview Design &#8599;
+                                </span>
+                            </a>
+                        </div>
+
+                        <h3 class="font-heading text-2xl font-bold text-zitro-navy mb-2">Z Creations Invitations and Printing</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                            Built from real customer transactions across Facebook, TikTok, Instagram, Pinterest, and Payhip—showcasing custom invitations and print designs.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span id="zcreations-status-text" class="text-xs font-semibold text-slate-500">Status: Screenshot Ready (Pre-Launch)</span>
+                        <a data-zcreations-link id="zcreations-footer-link" href="#contact" class="text-sm font-semibold text-zitro-blue hover:text-zitro-blueHover inline-flex items-center gap-1">
+                            Request Sample / Link
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Part B: Commercial Product Photography & Image Manipulation (3 Highlighted Edits in images/ folder) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Edit 1: images/Lumiere2.jpg -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-xs group">
+                    <div class="aspect-[4/5] bg-slate-100 overflow-hidden">
+                        <img src="images/Lumiere2.jpg" alt="Sugar-crusted pastry and branded coffee cup edit" onerror="this.src='https://placehold.co/600x750/090D16/BA9731?text=Lumiere+Pastry+%26+Cup'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-zitro-teal">Product &amp; Packaging Edit</span>
+                        <h4 class="font-heading font-bold text-base text-zitro-navy mt-1">Sugar Pastry &amp; Branded Cup</h4>
+                        <p class="text-xs text-slate-600 mt-1.5">Crisp texture lighting with realistic café cup branding.</p>
+                    </div>
+                </div>
+
+                <!-- Edit 2: images/Lumiere latte.jpg -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-xs group">
+                    <div class="aspect-[4/5] bg-slate-100 overflow-hidden">
+                        <img src="images/Lumiere latte.jpg" alt="Latte art ceramic mug with brand artwork edit" onerror="this.src='https://placehold.co/600x750/090D16/BA9731?text=Lumiere+Latte+Mug'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-[#9A7A1E]">Image Manipulation</span>
+                        <h4 class="font-heading font-bold text-base text-zitro-navy mt-1">Artisan Latte</h4>
+                        <p class="text-xs text-slate-600 mt-1.5">Warm wood tones, foam detail, and custom mug emblem placement.</p>
+                    </div>
+                </div>
+
+                <!-- Edit 3: images/chocolatecake.jpg -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-xs group">
+                    <div class="aspect-[4/5] bg-slate-100 overflow-hidden">
+                        <img src="images/chocolatecake.jpg" alt="Chocolate raspberry cake on gold plate product shot" onerror="this.src='https://placehold.co/600x750/090D16/BA9731?text=Chocolate+Cake+Edit'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-zitro-blue">Commercial Food Shot</span>
+                        <h4 class="font-heading font-bold text-base text-zitro-navy mt-1">Chocolate Cake on Gold Plate</h4>
+                        <p class="text-xs text-slate-600 mt-1.5">Rich cocoa layers, glossy finish, and editorial menu appeal.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View More Product Shoot CTA -> Dedicated Archive Page (Directly below Product Photography Grid) -->
+            <div class="mt-10 text-center">
+                <a href="product-shoots.html" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-white bg-zitro-slate hover:bg-zitro-navy border border-[#BA9731]/40 shadow-sm hover:shadow-md transition-all duration-200">
+                    View More Product Shoot
+                    <svg class="w-4 h-4 text-[#BA9731]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                    </svg>
+                </a>
+                <p class="text-xs text-slate-500 mt-2.5">
+                    Explore upcoming and future commercial product shoots in the dedicated gallery page.
+                </p>
+            </div>
+
+            <!-- Part C: Featured 22-Second Short-Form Video Sample on Facebook (Positioned below View More Product Shoot) -->
+            <div class="mt-12 bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 shadow-xs">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <div class="md:col-span-4">
+                        <a href="https://www.facebook.com/share/r/19peZWLP5W/" target="_blank" rel="noopener noreferrer" aria-label="Watch 22-second short-form video on Facebook" class="block relative aspect-[4/5] w-full max-w-[260px] mx-auto rounded-xl overflow-hidden bg-slate-900 border border-slate-200 group">
+                            <img src="screenshots/reel-22s-preview.jpg" alt="22-second short-form video sample preview" onerror="this.src='https://placehold.co/600x750/090D16/BA9731?text=22s+Short-Form+Reel'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                            <span class="absolute inset-0 bg-slate-950/35 group-hover:bg-slate-950/20 transition-colors flex items-center justify-center">
+                                <span class="w-14 h-14 rounded-full bg-zitro-slate/90 border border-[#BA9731] text-[#BA9731] flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                                    <svg class="w-6 h-6 ml-0.5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+                                </span>
+                            </span>
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-bold bg-zitro-slate/90 text-[#BA9731] border border-[#BA9731]/40">0:22 Reel</span>
+                        </a>
+                    </div>
+                    <div class="md:col-span-8 space-y-3 text-center md:text-left">
+                        <div class="inline-flex items-center gap-2">
+                            <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-teal-50 text-zitro-teal">Content Creation Sample</span>
+                            <span class="text-xs font-medium text-slate-400">Facebook Reel &bull; 22 Seconds</span>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-zitro-navy">Short-Form Video &amp; Brand Content Edit</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed max-w-2xl">
+                            A concise 22-second short-form video published on the Zitro Digital Facebook Page—built for quick hooks, clean pacing, and social engagement.
+                        </p>
+                        <div class="pt-2">
+                            <a href="https://www.facebook.com/share/r/19peZWLP5W/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm transition-all">
+                                <span>Watch 22s Video on Facebook</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========================================================
+         5. WHY WORK WITH ZITRO DIGITAL (#why-work-with-me)
+    ========================================================== -->
+    <section id="why-work-with-me" class="py-20 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-5 space-y-4">
+                    <span class="text-xs font-bold tracking-widest uppercase text-zitro-blue bg-blue-50 px-3.5 py-1.5 rounded-full">
+                        Why Work With Me
+                    </span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-zitro-navy tracking-tight">
+                        Practical Craft, Honest Scope &amp; Personal Attention
+                    </h2>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        When you work with Zitro Digital Solutions, you deal directly with the creator building your site, editing your professional-looking product images, crafting scroll-stopping content for your social media to attract more potential sales, and shaping your brand visuals.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+                        <h3 class="font-heading font-bold text-lg text-zitro-navy mb-2">Real Proof of Execution</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Backed by live web builds, commercial product edits, and real client orders through Z Creations.
+                        </p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+                        <h3 class="font-heading font-bold text-lg text-zitro-navy mb-2">Visuals + Web Together</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Your product photos, graphics, and website layout are crafted to look cohesive from day one.
+                        </p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+                        <h3 class="font-heading font-bold text-lg text-zitro-navy mb-2">Calm, Clear Communication</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Rooted in calm storytelling and community care—focused on what actually moves your business forward.
+                        </p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+                        <h3 class="font-heading font-bold text-lg text-zitro-navy mb-2">Built for Fast Launch</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Clean, lightweight pages designed to go live quickly without unnecessary delays or clutter.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         6. CALL TO ACTION / CONTACT (#contact)
+    ========================================================== -->
+    <section id="contact" class="py-16 lg:py-20 bg-zitro-slate text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-block text-xs font-bold tracking-widest uppercase text-[#BA9731] bg-white/5 border border-[#BA9731]/30 px-3.5 py-1.5 rounded-full mb-4">
+                Ready to Start Something Real?
+            </span>
+            <h2 class="font-heading text-3xl sm:text-4xl font-extrabold tracking-tight mb-4">
+                Let’s Build Your Website or Elevate Your Product Visuals
+            </h2>
+            <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
+                Need a clean business website, commercial product photo edits, invitation/print design, or short-form content? Reach out directly and let’s keep things simple and actionable.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <!-- Replace mailto:hello@zitrodigital.solutions with your preferred contact email or Messenger link -->
+                <a href="mailto:hello@zitrodigital.solutions?subject=Project%20Inquiry%20-%20Zitro%20Digital%20Solutions" class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-md transition-all">
+                    Send a Project Inquiry
+                </a>
+                <a href="#portfolio" class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 rounded-xl text-base font-semibold text-[#BA9731] bg-white/5 hover:bg-white/10 border border-[#BA9731]/40 transition-all">
+                    Review Portfolio First
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         7. SLEEK DARK FOOTER (#090D16)
+    ========================================================== -->
+    <footer class="bg-[#060911] text-slate-400 pt-16 pb-12 border-t border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800/80">
+                
+                <!-- Brand Column (Gold "Z" PNG on the left of ZITRO DIGITAL) -->
+                <div class="lg:col-span-5 space-y-4">
+                    <a href="#home" class="flex items-center gap-3">
+                        <img src="logo.png" alt="Zitro Digital Solutions Logo" onerror="this.src='https://placehold.co/64x64/090D16/BA9731?text=Z'" class="h-9 w-9 object-contain rounded-lg">
+                        <div class="flex flex-col leading-none">
+                            <span class="font-heading font-extrabold text-lg tracking-tight text-[#BA9731]">
+                                ZITRO DIGITAL
+                            </span>
+                            <span class="text-[9px] font-bold tracking-[0.22em] uppercase text-white mt-0.5">SOLUTIONS</span>
+                        </div>
+                    </a>
+                    <p class="text-sm leading-relaxed max-w-sm text-slate-400">
+                        Hands-on web design, commercial product photography &amp; image manipulation, print/invitation graphics, and short-form content creation.
+                    </p>
+                    <!-- Social Media Icons -->
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="#contact" aria-label="Facebook" class="w-9 h-9 rounded-lg bg-slate-900 hover:bg-zitro-blue text-slate-400 hover:text-white border border-slate-800 flex items-center justify-center transition-colors">
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path></svg>
+                        </a>
+                        <a href="#contact" aria-label="Instagram" class="w-9 h-9 rounded-lg bg-slate-900 hover:bg-zitro-blue text-slate-400 hover:text-white border border-slate-800 flex items-center justify-center transition-colors">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#contact" aria-label="Pinterest" class="w-9 h-9 rounded-lg bg-slate-900 hover:bg-zitro-blue text-slate-400 hover:text-white border border-slate-800 flex items-center justify-center transition-colors">
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.64 7.86 6.37 9.31-.09-.79-.17-2 .03-2.86.19-.78 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .9-.57 2.24-.87 3.48-.25 1.04.52 1.88 1.54 1.88 1.85 0 3.27-1.95 3.27-4.76 0-2.49-1.79-4.23-4.34-4.23-2.96 0-4.69 2.22-4.69 4.51 0 .89.34 1.85.77 2.37.08.1.1.19.07.3-.08.32-.26 1.04-.29 1.18-.05.19-.15.23-.35.14-1.31-.61-2.13-2.52-2.13-4.06 0-3.31 2.4-6.35 6.93-6.35 3.64 0 6.47 2.59 6.47 6.06 0 3.62-2.28 6.53-5.45 6.53-1.06 0-2.06-.55-2.4-1.2l-.65 2.49c-.24.91-.88 2.05-1.31 2.75.99.31 2.04.47 3.13.47 5.52 0 10-4.48 10-10S17.52 2 12 2z"></path></svg>
+                        </a>
+                        <a href="#contact" aria-label="TikTok" class="w-9 h-9 rounded-lg bg-slate-900 hover:bg-zitro-blue text-slate-400 hover:text-white border border-slate-800 flex items-center justify-center transition-colors">
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-white">Navigation</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#portfolio" class="hover:text-white transition-colors">Portfolio Showcase</a></li>
+                        <li><a href="product-shoots.html" class="hover:text-white transition-colors">More Product Shoots</a></li>
+                        <li><a href="#why-work-with-me" class="hover:text-white transition-colors">Why Work With Me</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Start a Project</a></li>
+                    </ul>
+                </div>
+
+                <!-- Core Capabilities Links -->
+                <div class="lg:col-span-4 space-y-3">
+                    <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-white">Core Capabilities</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#services" class="hover:text-teal-400 transition-colors">Web Design &amp; Development</a></li>
+                        <li><a href="#services" class="hover:text-teal-400 transition-colors">Product Photography &amp; Image Manipulation</a></li>
+                        <li><a href="#services" class="hover:text-teal-400 transition-colors">Graphic Design &amp; Print Collaterals</a></li>
+                        <li><a href="#services" class="hover:text-teal-400 transition-colors">Content Creation &amp; Video Edits</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright Bar -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 Zitro Digital Solutions. All rights reserved.</p>
+                <p>Crafted with care in the Philippines.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         JAVASCRIPT INTERACTIVITY
+    ========================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // TODO: Palitan ito ng live URL kapag naka-deploy na ang Z Creations sa Netlify
+            // Halimbawa: const ZCREATIONS_LIVE_URL = "https://zcreationsinvitations.netlify.app";
+            const ZCREATIONS_LIVE_URL = "";
+
+            const cleanLiveUrl = ZCREATIONS_LIVE_URL.trim();
+            const isLive = /^https?:\/\//i.test(cleanLiveUrl);
+            const targetUrl = isLive ? cleanLiveUrl : "#contact";
+
+            document.querySelectorAll('[data-zcreations-link]').forEach(link => {
+                link.setAttribute('href', targetUrl);
+                if (isLive) {
+                    link.setAttribute('target', '_blank');
+                    link.setAttribute('rel', 'noopener noreferrer');
+                } else {
+                    link.removeAttribute('target');
+                    link.removeAttribute('rel');
+                }
+            });
+
+            if (isLive) {
+                const badge = document.getElementById('zcreations-status-badge');
+                const barLabel = document.getElementById('zcreations-bar-label');
+                const overlayCta = document.getElementById('zcreations-overlay-cta');
+                const statusText = document.getElementById('zcreations-status-text');
+                const footerLink = document.getElementById('zcreations-footer-link');
+
+                if (badge) {
+                    badge.textContent = "Live on Netlify";
+                    badge.className = "text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-teal-50 text-zitro-teal";
+                }
+                if (barLabel) {
+                    barLabel.textContent = cleanLiveUrl.replace(/^https?:\/\//i, '');
+                }
+                if (overlayCta) {
+                    overlayCta.textContent = "Visit Live Site &#8599;";
+                }
+                if (statusText) {
+                    statusText.textContent = "Status: Live on Netlify";
+                }
+                if (footerLink) {
+                    footerLink.innerHTML = 'Open Live Website <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>';
+                }
+            }
+
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const hamburgerIcon = document.getElementById('hamburger-icon');
+            const closeIcon = document.getElementById('close-icon');
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+            function toggleMobileMenu() {
+                if (!mobileMenu) return;
+                const isHidden = mobileMenu.classList.contains('hidden');
+                if (isHidden) {
+                    mobileMenu.classList.remove('hidden');
+                    if (hamburgerIcon) hamburgerIcon.classList.add('hidden');
+                    if (closeIcon) closeIcon.classList.remove('hidden');
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    if (hamburgerIcon) hamburgerIcon.classList.remove('hidden');
+                    if (closeIcon) closeIcon.classList.add('hidden');
+                }
+            }
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+            }
+
+            mobileNavLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                        toggleMobileMenu();
+                    }
+                });
+            });
+
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            window.addEventListener('scroll', () => {
+                let current = '';
+                const scrollY = window.pageYOffset;
+
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop - 120;
+                    const sectionHeight = section.offsetHeight;
+                    if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('text-[#BA9731]', 'font-semibold');
+                    link.classList.add('text-white');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.remove('text-white');
+                        link.classList.add('text-[#BA9731]', 'font-semibold');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
