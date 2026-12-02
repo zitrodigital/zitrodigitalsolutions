@@ -103,7 +103,7 @@
 
                 <!-- Desktop CTA Button -->
                 <div class="hidden md:flex items-center">
-                    <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm hover:shadow-md transition-all duration-200">
+                    <a href="inquiry.html" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm hover:shadow-md transition-all duration-200">
                         Start a Project
                         <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
@@ -133,7 +133,7 @@
             <a href="#founder-bio" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Founder</a>
             <a href="#why-work-with-me" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Why Work With Me</a>
             <div class="pt-2">
-                <a href="#contact" class="mobile-nav-link w-full flex items-center justify-center px-5 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm">
+                <a href="inquiry.html" class="mobile-nav-link w-full flex items-center justify-center px-5 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm">
                     Start a Project
                 </a>
             </div>
@@ -819,157 +819,33 @@
     </section>
 
     <!-- =========================================================
-         6. INTERACTIVE PACKAGE ESTIMATOR & PROJECT INQUIRY (#contact)
+         6. CALL TO ACTION BANNER -> inquiry.html
     ========================================================== -->
-    <section id="contact" class="py-16 lg:py-24 bg-zitro-slate text-white">
+    <section class="py-16 lg:py-20 bg-zitro-slate text-white border-t border-slate-800/80">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-12">
-                <span class="inline-block text-xs font-bold tracking-widest uppercase text-[#BA9731] bg-white/5 border border-[#BA9731]/30 px-3.5 py-1.5 rounded-full mb-4">
-                    Ready to Start Something Real?
-                </span>
-                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold tracking-tight mb-4">
-                    Estimate Your Scope &amp; Send a Project Inquiry
-                </h2>
-                <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
-                    Select your primary service and optional add-ons below to see an instant ballpark estimate, then submit your brief directly to our project tracker.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-                <!-- Left Column: Interactive Package Estimator -->
-                <div class="lg:col-span-5 bg-white/5 border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-6">
-                    <div>
-                        <span class="text-xs font-bold uppercase tracking-wider text-zitro-teal">Step 1 &bull; Quick Estimator</span>
-                        <h3 class="font-heading text-xl font-bold text-white mt-1">Build Your Project Scope</h3>
-                    </div>
-
-                    <div>
-                        <label for="inquiry-service" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
-                            Primary Service
-                        </label>
-                        <select id="inquiry-service" class="w-full rounded-xl bg-slate-900 border border-slate-700 text-white px-4 py-3 text-sm focus:outline-none focus:border-[#BA9731]">
-                            <option value="Interactive Wedding / Event Microsite" data-min="3500" data-max="6500">Interactive Wedding / Event Microsite</option>
-                            <option value="Business / Cafe Website" data-min="5000" data-max="12000">Business / Café Website</option>
-                            <option value="Product Photography & Image Manipulation" data-min="1500" data-max="4500">Product Photography &amp; Image Manipulation</option>
-                            <option value="Graphic Design & Print Collaterals" data-min="1000" data-max="3500">Graphic Design &amp; Print Collaterals</option>
-                            <option value="Short-Form Video & Content Creation" data-min="1500" data-max="4000">Short-Form Video &amp; Content Creation</option>
-                        </select>
-                    </div>
-
-                    <div>
-                        <span class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2.5">
-                            Optional Add-Ons
-                        </span>
-                        <div class="space-y-2.5 text-sm">
-                            <label class="flex items-start gap-3 p-3 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 cursor-pointer">
-                                <input type="checkbox" class="estimator-addon mt-0.5 rounded border-slate-600 text-zitro-blue focus:ring-0" value="Google Sheets RSVP / Lead Integration" data-min="1000" data-max="1500">
-                                <span class="flex-1">
-                                    <span class="font-medium text-white block">Google Sheets RSVP / Lead Integration</span>
-                                    <span class="text-xs text-slate-400">Automated response logging to your own Sheet (+&#8369;1,000 – &#8369;1,500)</span>
-                                </span>
-                            </label>
-
-                            <label class="flex items-start gap-3 p-3 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 cursor-pointer">
-                                <input type="checkbox" class="estimator-addon mt-0.5 rounded border-slate-600 text-zitro-blue focus:ring-0" value="Product Photo Retouch Pack (5 Edits)" data-min="1200" data-max="2000">
-                                <span class="flex-1">
-                                    <span class="font-medium text-white block">Product Photo Retouch Pack (5 Edits)</span>
-                                    <span class="text-xs text-slate-400">Commercial color grading &amp; branding mockups (+&#8369;1,200 – &#8369;2,000)</span>
-                                </span>
-                            </label>
-
-                            <label class="flex items-start gap-3 p-3 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 cursor-pointer">
-                                <input type="checkbox" class="estimator-addon mt-0.5 rounded border-slate-600 text-zitro-blue focus:ring-0" value="Short-Form Promo Reel (15-30s)" data-min="1000" data-max="1800">
-                                <span class="flex-1">
-                                    <span class="font-medium text-white block">Short-Form Promo Reel (15–30s)</span>
-                                    <span class="text-xs text-slate-400">Vertical edit for FB Reels / TikTok (+&#8369;1,000 – &#8369;1,800)</span>
-                                </span>
-                            </label>
-
-                            <label class="flex items-start gap-3 p-3 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 cursor-pointer">
-                                <input type="checkbox" class="estimator-addon mt-0.5 rounded border-slate-600 text-zitro-blue focus:ring-0" value="Matching Print / Digital Invitation Suite" data-min="800" data-max="1500">
-                                <span class="flex-1">
-                                    <span class="font-medium text-white block">Matching Print / Digital Invitation Suite</span>
-                                    <span class="text-xs text-slate-400">Cohesive print-ready card &amp; social assets (+&#8369;800 – &#8369;1,500)</span>
-                                </span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <!-- Live Estimate Display Box -->
-                    <div class="rounded-2xl bg-gradient-to-br from-slate-900 to-[#0D1322] border border-[#BA9731]/40 p-5">
-                        <span class="text-[11px] font-bold uppercase tracking-widest text-[#BA9731]">Estimated Ballpark Range</span>
-                        <div id="estimate-display" class="font-heading text-2xl sm:text-3xl font-extrabold text-white mt-1">
-                            &#8369;3,500 – &#8369;6,500
-                        </div>
-                        <p class="text-xs text-slate-400 mt-1.5">
-                            Final quote is confirmed after reviewing your exact deliverables and timeline.
-                        </p>
-                    </div>
+            <div class="rounded-3xl bg-white/5 border border-[#BA9731]/35 p-8 sm:p-10 lg:p-12 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+                <div class="max-w-2xl">
+                    <span class="inline-block text-xs font-bold tracking-widest uppercase text-[#BA9731] bg-white/5 border border-[#BA9731]/30 px-3.5 py-1.5 rounded-full mb-4">
+                        Ready to Start Something Real?
+                    </span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold tracking-tight mb-3">
+                        Estimate Your Scope &amp; Send a Project Brief
+                    </h2>
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+                        Open our interactive scope estimator to select your service and optional add-ons, see an instant ballpark range, and submit your inquiry.
+                    </p>
                 </div>
 
-                <!-- Right Column: Google Sheets Inquiry Form -->
-                <div class="lg:col-span-7 bg-white text-zitro-navy rounded-3xl p-6 sm:p-8 lg:p-10 shadow-2xl">
-                    <div class="mb-6">
-                        <span class="text-xs font-bold uppercase tracking-wider text-zitro-blue">Step 2 &bull; Direct Project Brief</span>
-                        <h3 class="font-heading text-2xl font-extrabold text-zitro-navy mt-1">Tell Me About Your Project</h3>
-                    </div>
-
-                    <form id="zitro-inquiry-form" class="space-y-5">
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <label for="inquiry-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                                    Your Name / Brand *
-                                </label>
-                                <input type="text" id="inquiry-name" required placeholder="e.g., Juan Dela Cruz / Café Luna" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
-                            </div>
-
-                            <div>
-                                <label for="inquiry-email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                                    Email Address *
-                                </label>
-                                <input type="email" id="inquiry-email" required placeholder="you@example.com" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
-                            </div>
-                        </div>
-
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <label for="inquiry-contact" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                                    Messenger / Mobile / Viber
-                                </label>
-                                <input type="text" id="inquiry-contact" placeholder="e.g., 0917-xxx-xxxx or FB Name" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
-                            </div>
-
-                            <div>
-                                <label for="inquiry-budget-display" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                                    Selected Estimate
-                                </label>
-                                <input type="text" id="inquiry-budget-display" readonly value="₱3,500 – ₱6,500" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-semibold text-zitro-navy focus:outline-none">
-                            </div>
-                        </div>
-
-                        <div>
-                            <label for="inquiry-brief" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                                Project Details &amp; Target Date *
-                            </label>
-                            <textarea id="inquiry-brief" rows="4" required placeholder="Share your event date, business goals, preferred style, or any sample links..." class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue"></textarea>
-                        </div>
-
-                        <!-- Status Feedback Alert -->
-                        <div id="inquiry-feedback" class="hidden rounded-xl p-4 text-sm font-medium"></div>
-
-                        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
-                            <button type="submit" id="inquiry-submit-btn" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-md hover:shadow-lg transition-all">
-                                <span>Send Project Inquiry</span>
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                                </svg>
-                            </button>
-
-                            <a href="mailto:hello@zitrodigital.solutions?subject=Project%20Inquiry%20-%20Zitro%20Digital%20Solutions" class="text-xs font-semibold text-slate-500 hover:text-zitro-blue transition-colors">
-                                Or email directly &#8599;
-                            </a>
-                        </div>
-                    </form>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 shrink-0">
+                    <a href="inquiry.html" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-md hover:shadow-lg transition-all">
+                        <span>Start a Project</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                        </svg>
+                    </a>
+                    <a href="review.html" class="inline-flex items-center justify-center px-6 py-4 rounded-xl text-base font-semibold text-[#BA9731] bg-white/5 hover:bg-white/10 border border-[#BA9731]/40 transition-colors">
+                        Leave a Review &#8599;
+                    </a>
                 </div>
             </div>
         </div>
@@ -998,16 +874,16 @@
                     </p>
                     <!-- Social Media Icons -->
                     <div class="flex items-center gap-3 pt-2">
-                        <a href="#contact" aria-label="Facebook" class="w-9 h-9 rounded-lg bg-slate-900 hover:bg-zitro-blue text-slate-400 hover:text-white border border-slate-800 flex items-center justify-center transition-colors">
+                        <a href="inquiry.html" aria-label="Facebook" class="w-9 h-9 rounded-lg bg-slate-900 hover:bg-zitro-blue text-slate-400 hover:text-white border border-slate-800 flex items-center justify-center transition-colors">
                             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path></svg>
                         </a>
-                        <a href="#contact" aria-label="Instagram" class="w-9 h-9 rounded-lg bg-slate-900 hover:bg-zitro-blue text-slate-400 hover:text-white border border-slate-800 flex items-center justify-center transition-colors">
+                        <a href="inquiry.html" aria-label="Instagram" class="w-9 h-9 rounded-lg bg-slate-900 hover:bg-zitro-blue text-slate-400 hover:text-white border border-slate-800 flex items-center justify-center transition-colors">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
                         </a>
-                        <a href="#contact" aria-label="Pinterest" class="w-9 h-9 rounded-lg bg-slate-900 hover:bg-zitro-blue text-slate-400 hover:text-white border border-slate-800 flex items-center justify-center transition-colors">
+                        <a href="inquiry.html" aria-label="Pinterest" class="w-9 h-9 rounded-lg bg-slate-900 hover:bg-zitro-blue text-slate-400 hover:text-white border border-slate-800 flex items-center justify-center transition-colors">
                             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.64 7.86 6.37 9.31-.09-.79-.17-2 .03-2.86.19-.78 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .9-.57 2.24-.87 3.48-.25 1.04.52 1.88 1.54 1.88 1.85 0 3.27-1.95 3.27-4.76 0-2.49-1.79-4.23-4.34-4.23-2.96 0-4.69 2.22-4.69 4.51 0 .89.34 1.85.77 2.37.08.1.1.19.07.3-.08.32-.26 1.04-.29 1.18-.05.19-.15.23-.35.14-1.31-.61-2.13-2.52-2.13-4.06 0-3.31 2.4-6.35 6.93-6.35 3.64 0 6.47 2.59 6.47 6.06 0 3.62-2.28 6.53-5.45 6.53-1.06 0-2.06-.55-2.4-1.2l-.65 2.49c-.24.91-.88 2.05-1.31 2.75.99.31 2.04.47 3.13.47 5.52 0 10-4.48 10-10S17.52 2 12 2z"></path></svg>
                         </a>
-                        <a href="#contact" aria-label="TikTok" class="w-9 h-9 rounded-lg bg-slate-900 hover:bg-zitro-blue text-slate-400 hover:text-white border border-slate-800 flex items-center justify-center transition-colors">
+                        <a href="inquiry.html" aria-label="TikTok" class="w-9 h-9 rounded-lg bg-slate-900 hover:bg-zitro-blue text-slate-400 hover:text-white border border-slate-800 flex items-center justify-center transition-colors">
                             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"></path></svg>
                         </a>
                     </div>
@@ -1024,7 +900,7 @@
                         <li><a href="microsites.html" class="hover:text-white transition-colors">More Interactive Microsite</a></li>
                         <li><a href="product-shoots.html" class="hover:text-white transition-colors">More Product Shoots</a></li>
                         <li><a href="#why-work-with-me" class="hover:text-white transition-colors">Why Work With Me</a></li>
-                        <li><a href="#contact" class="hover:text-white transition-colors">Start a Project</a></li>
+                        <li><a href="inquiry.html" class="hover:text-white transition-colors">Start a Project</a></li>
                         <li><a href="review.html" class="hover:text-white transition-colors">Leave a Review</a></li>
                     </ul>
                 </div>
@@ -1061,7 +937,7 @@
 
             const cleanLiveUrl = ZCREATIONS_LIVE_URL.trim();
             const isLive = /^https?:\/\//i.test(cleanLiveUrl);
-            const targetUrl = isLive ? cleanLiveUrl : "#contact";
+            const targetUrl = isLive ? cleanLiveUrl : "inquiry.html";
 
             document.querySelectorAll('[data-zcreations-link]').forEach(link => {
                 link.setAttribute('href', targetUrl);
@@ -1145,104 +1021,7 @@
                 });
             });
 
-            // 4. Interactive Package Estimator Logic
-            const serviceSelect = document.getElementById('inquiry-service');
-            const addonCheckboxes = document.querySelectorAll('.estimator-addon');
-            const estimateDisplay = document.getElementById('estimate-display');
-            const budgetDisplayInput = document.getElementById('inquiry-budget-display');
-
-            function formatPeso(num) {
-                return '₱' + Number(num).toLocaleString('en-PH');
-            }
-
-            function recalculateEstimate() {
-                if (!serviceSelect) return;
-                const selectedOption = serviceSelect.options[serviceSelect.selectedIndex];
-                let minTotal = Number(selectedOption.dataset.min || 0);
-                let maxTotal = Number(selectedOption.dataset.max || 0);
-
-                addonCheckboxes.forEach(cb => {
-                    if (cb.checked) {
-                        minTotal += Number(cb.dataset.min || 0);
-                        maxTotal += Number(cb.dataset.max || 0);
-                    }
-                });
-
-                const formattedRange = `${formatPeso(minTotal)} – ${formatPeso(maxTotal)}`;
-                if (estimateDisplay) estimateDisplay.textContent = formattedRange;
-                if (budgetDisplayInput) budgetDisplayInput.value = formattedRange;
-            }
-
-            if (serviceSelect) {
-                serviceSelect.addEventListener('change', recalculateEstimate);
-                addonCheckboxes.forEach(cb => cb.addEventListener('change', recalculateEstimate));
-                recalculateEstimate();
-            }
-
-            // 5. Google Sheets Inquiry Form Submission (doPost -> Inquiries tab)
-            const inquiryForm = document.getElementById('zitro-inquiry-form');
-            const inquirySubmitBtn = document.getElementById('inquiry-submit-btn');
-            const inquiryFeedback = document.getElementById('inquiry-feedback');
-
-            if (inquiryForm) {
-                inquiryForm.addEventListener('submit', async (e) => {
-                    e.preventDefault();
-
-                    const selectedAddOns = Array.from(addonCheckboxes)
-                        .filter(cb => cb.checked)
-                        .map(cb => cb.value)
-                        .join(', ');
-
-                    const payload = {
-                        type: "inquiry",
-                        submittedAt: new Date().toISOString(),
-                        name: document.getElementById('inquiry-name').value.trim(),
-                        email: document.getElementById('inquiry-email').value.trim(),
-                        contact: document.getElementById('inquiry-contact').value.trim(),
-                        service: serviceSelect ? serviceSelect.value : "",
-                        addOns: selectedAddOns || "None",
-                        estimatedBudget: budgetDisplayInput ? budgetDisplayInput.value : "",
-                        brief: document.getElementById('inquiry-brief').value.trim(),
-                        status: "New"
-                    };
-
-                    if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.includes("PASTE_YOUR")) {
-                        inquiryFeedback.className = "rounded-xl p-4 text-sm font-medium bg-amber-50 text-amber-800 border border-amber-200";
-                        inquiryFeedback.textContent = "Setup note: Paste your deployed Apps Script Web App URL in APPS_SCRIPT_URL inside index.html to activate live Google Sheets saving.";
-                        inquiryFeedback.classList.remove('hidden');
-                        return;
-                    }
-
-                    inquirySubmitBtn.disabled = true;
-                    inquirySubmitBtn.classList.add('opacity-70', 'cursor-not-allowed');
-                    inquirySubmitBtn.querySelector('span').textContent = "Sending Inquiry...";
-
-                    try {
-                        await fetch(APPS_SCRIPT_URL, {
-                            method: "POST",
-                            mode: "no-cors",
-                            headers: { "Content-Type": "text/plain;charset=utf-8" },
-                            body: JSON.stringify(payload)
-                        });
-
-                        inquiryFeedback.className = "rounded-xl p-4 text-sm font-medium bg-teal-50 text-teal-800 border border-teal-200";
-                        inquiryFeedback.textContent = "Salamat! Your project inquiry has been recorded. We'll reach out shortly with your tailored proposal.";
-                        inquiryFeedback.classList.remove('hidden');
-                        inquiryForm.reset();
-                        recalculateEstimate();
-                    } catch (err) {
-                        inquiryFeedback.className = "rounded-xl p-4 text-sm font-medium bg-rose-50 text-rose-800 border border-rose-200";
-                        inquiryFeedback.textContent = "Something went wrong while sending your inquiry. Please try again or email us directly.";
-                        inquiryFeedback.classList.remove('hidden');
-                    } finally {
-                        inquirySubmitBtn.disabled = false;
-                        inquirySubmitBtn.classList.remove('opacity-70', 'cursor-not-allowed');
-                        inquirySubmitBtn.querySelector('span').textContent = "Send Project Inquiry";
-                    }
-                });
-            }
-
-            // 6. Helper to safely escape dynamic HTML from Google Sheets
+            // 4. Helper to safely escape dynamic HTML from Google Sheets
             function escapeHtml(str) {
                 return String(str || "")
                     .replace(/&/g, "&amp;")
@@ -1257,7 +1036,7 @@
                 return v === "TRUE" || v === "YES" || v === "1";
             }
 
-            // 7. Load Dynamic Microsites, ProductShoots & Approved Reviews from Google Sheets (doGet)
+            // 5. Load Dynamic Microsites, ProductShoots & Approved Reviews from Google Sheets (doGet)
             async function loadSheetPortfolioData() {
                 if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.includes("PASTE_YOUR")) return;
 
@@ -1278,7 +1057,7 @@
                         micrositesGrid.innerHTML = featuredMicrosites.map(item => {
                             const title = escapeHtml(item.Title);
                             const category = escapeHtml(item.Category || "Interactive Microsite");
-                            const liveUrl = escapeHtml(item.LiveUrl || "#contact");
+                            const liveUrl = escapeHtml(item.LiveUrl || "inquiry.html");
                             const cleanHost = String(item.LiveUrl || "").replace(/^https?:\/\//i, '');
                             const previewImg = escapeHtml(item.PreviewImage || "https://placehold.co/960x600/090D16/BA9731?text=Preview");
                             const desc = escapeHtml(item.Description || "");
