@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leave a Review | Zitro Digital Solutions</title>
+    <title>Under Upgrade | Zitro Digital Solutions</title>
 
     <!-- Google Fonts: Plus Jakarta Sans & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,8 +36,7 @@
                         }
                     },
                     boxShadow: {
-                        'soft': '0 10px 40px -10px rgba(15, 23, 42, 0.06)',
-                        'card-hover': '0 20px 40px -12px rgba(37, 99, 235, 0.12)',
+                        'soft': '0 10px 40px -10px rgba(15, 23, 42, 0.08)',
                     }
                 }
             }
@@ -53,6 +52,13 @@
         }
         h1, h2, h3, h4, .font-heading {
             font-family: 'Plus Jakarta Sans', 'sans-serif';
+        }
+        @keyframes subtlePulse {
+            0%, 100% { transform: scale(1); opacity: 0.9; }
+            50% { transform: scale(1.08); opacity: 1; }
+        }
+        .animate-polish {
+            animation: subtlePulse 2.8s ease-in-out infinite;
         }
     </style>
 </head>
@@ -87,11 +93,8 @@
 
                 <!-- Desktop CTA Button -->
                 <div class="hidden md:flex items-center">
-                    <a href="index.html#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm hover:shadow-md transition-all duration-200">
-                        Start a Project
-                        <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                        </svg>
+                    <a href="index.html#portfolio" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm hover:shadow-md transition-all duration-200">
+                        Explore Work
                     </a>
                 </div>
 
@@ -111,163 +114,83 @@
 
         <!-- Mobile Dropdown Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-zitro-slate border-b border-slate-800/80 px-4 pt-2 pb-6 space-y-2 shadow-lg">
-            <a href="index.html#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Home</a>
-            <a href="index.html#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Services</a>
-            <a href="index.html#portfolio" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Portfolio</a>
-            <a href="microsites.html" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Microsites</a>
-            <a href="product-shoots.html" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Product Shoots</a>
+            <a href="index.html#home" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Home</a>
+            <a href="index.html#services" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Services</a>
+            <a href="index.html#portfolio" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Portfolio</a>
+            <a href="microsites.html" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Microsites</a>
+            <a href="product-shoots.html" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Product Shoots</a>
             <div class="pt-2">
-                <a href="index.html#contact" class="mobile-nav-link w-full flex items-center justify-center px-5 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm">
-                    Start a Project
+                <a href="index.html#portfolio" class="w-full flex items-center justify-center px-5 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm">
+                    Explore Work
                 </a>
             </div>
         </div>
     </header>
 
     <!-- =========================================================
-         2. MAIN REVIEW CONTENT
+         2. ELEGANT MAINTENANCE & REBUILD CARD
     ========================================================== -->
-    <main class="flex-1 py-14 lg:py-20">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <main class="flex-1 flex items-center justify-center py-16 lg:py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <!-- Soft Ambient Accents -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#BA9731]/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-zitro-teal/10 rounded-full blur-3xl pointer-events-none"></div>
 
-            <!-- Page Header -->
-            <div class="max-w-3xl mx-auto text-center mb-12">
-                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-[#BA9731]/30 mb-4">
-                    <span class="w-2 h-2 rounded-full bg-[#BA9731]"></span>
-                    <span class="text-xs font-bold tracking-widest uppercase text-[#9A7A1E]">
-                        Client Feedback &amp; Testimonials
-                    </span>
-                </span>
-                <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-zitro-navy tracking-tight mb-4">
-                    Share Your Experience With <span class="text-transparent bg-clip-text bg-gradient-to-r from-zitro-blue to-zitro-teal">Zitro Digital</span>
-                </h1>
-                <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
-                    Thank you for trusting us with your project. Your feedback helps future couples, cafés, creators, and business owners see how we work.
-                </p>
-            </div>
+        <div class="max-w-3xl w-full relative z-10">
+            <div class="bg-zitro-slate text-white rounded-3xl p-8 sm:p-12 lg:p-14 border border-[#BA9731]/35 shadow-2xl relative overflow-hidden">
+                <!-- Subtle Gold & Teal Inner Glow -->
+                <div class="absolute -top-28 right-0 w-72 h-72 bg-[#BA9731]/15 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-28 left-0 w-72 h-72 bg-zitro-teal/15 rounded-full blur-3xl pointer-events-none"></div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div class="relative z-10 text-center max-w-2xl mx-auto">
+                    <!-- Status Pill -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-[#BA9731]/35 mb-6">
+                        <span class="w-2.5 h-2.5 rounded-full bg-[#BA9731] animate-polish"></span>
+                        <span class="text-xs font-bold tracking-widest uppercase text-[#BA9731]">
+                            Currently Improving &amp; Rebuilding
+                        </span>
+                    </div>
 
-                <!-- Left Column: Info & Live Preview Card -->
-                <div class="lg:col-span-5 space-y-6">
-                    <div class="bg-zitro-slate text-white rounded-3xl p-6 sm:p-8 border border-[#BA9731]/35 shadow-xl relative overflow-hidden">
-                        <div class="absolute -top-16 -right-16 w-44 h-44 bg-[#BA9731]/15 rounded-full blur-3xl pointer-events-none"></div>
-                        <div class="absolute -bottom-16 -left-16 w-44 h-44 bg-zitro-teal/15 rounded-full blur-3xl pointer-events-none"></div>
+                    <!-- Main Editorial Heading -->
+                    <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-[1.15] mb-5">
+                        A Quick Behind-the-Scenes <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#BA9731] to-teal-300">Polish &amp; Upgrade</span>
+                    </h1>
 
-                        <div class="relative z-10 space-y-5">
-                            <span class="text-xs font-bold uppercase tracking-widest text-[#BA9731]">How Reviews Work</span>
-                            <h2 class="font-heading text-2xl font-bold leading-snug">
-                                Honest Notes From Real Projects
-                            </h2>
-                            <p class="text-slate-300 text-sm leading-relaxed">
-                                Whether we built your interactive wedding microsite, edited your product photos, designed print invitations, or produced short-form videos, we’d love to hear what stood out.
-                            </p>
+                    <!-- Core Message -->
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-4">
+                        We are currently improving and rebuilding this page to make it faster, cleaner, and even more helpful. Sorry for the inconvenience—good craft takes a little extra care.
+                    </p>
 
-                            <ul class="space-y-3 text-sm text-slate-200 pt-1">
-                                <li class="flex items-start gap-2.5">
-                                    <span class="text-zitro-teal font-bold mt-0.5">&#10003;</span>
-                                    <span>Submissions are logged safely in our project tracker.</span>
-                                </li>
-                                <li class="flex items-start gap-2.5">
-                                    <span class="text-zitro-teal font-bold mt-0.5">&#10003;</span>
-                                    <span>Reviewed before publishing on our main portfolio page.</span>
-                                </li>
-                                <li class="flex items-start gap-2.5">
-                                    <span class="text-zitro-teal font-bold mt-0.5">&#10003;</span>
-                                    <span>Only your name/brand, project type, rating, and message are shown publicly once approved.</span>
-                                </li>
-                            </ul>
+                    <!-- Lighthearted / Engaging Touch -->
+                    <p class="text-sm text-slate-400 italic mb-8">
+                        Think of this as a brief wardrobe change before stepping back onto the stage.
+                    </p>
+
+                    <!-- Mini Progress / Care Strip -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 text-left mb-9">
+                        <div class="p-4 rounded-2xl bg-white/5 border border-slate-800/90">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-[#BA9731] block">01 &bull; Refinements</span>
+                            <span class="text-xs sm:text-sm font-semibold text-white mt-0.5 block">Smoother Layout &amp; UX</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white/5 border border-slate-800/90">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-zitro-teal block">02 &bull; Upgrades</span>
+                            <span class="text-xs sm:text-sm font-semibold text-white mt-0.5 block">Fresh Features &amp; Polish</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white/5 border border-slate-800/90">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-blue-400 block">03 &bull; Return</span>
+                            <span class="text-xs sm:text-sm font-semibold text-white mt-0.5 block">Back Live Shortly</span>
                         </div>
                     </div>
 
-                    <!-- Live Testimonial Card Preview -->
-                    <div class="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-soft">
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[11px] font-bold uppercase tracking-widest text-zitro-blue">Live Card Preview</span>
-                            <span id="preview-stars" class="text-[#BA9731] text-sm tracking-wider">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                        </div>
-                        <p id="preview-message" class="text-sm text-slate-700 italic leading-relaxed mb-4">
-                            &ldquo;Clean design, fast turnaround, and very easy to collaborate with from start to finish.&rdquo;
-                        </p>
-                        <div class="pt-3 border-t border-slate-100">
-                            <div id="preview-client" class="font-heading font-bold text-sm text-zitro-navy">Your Name / Couple / Brand</div>
-                            <div id="preview-project" class="text-xs text-slate-500">Interactive Wedding / Event Microsite</div>
-                        </div>
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                        <a href="index.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-md hover:shadow-lg transition-all">
+                            <span>&larr; Back to Home</span>
+                        </a>
+                        <a href="index.html#portfolio" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-[#BA9731] bg-white/5 hover:bg-white/10 border border-[#BA9731]/40 transition-colors">
+                            <span>Browse Portfolio</span>
+                        </a>
                     </div>
                 </div>
-
-                <!-- Right Column: Review Submission Form -->
-                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200/90 shadow-soft">
-                    <div class="mb-6">
-                        <span class="text-xs font-bold uppercase tracking-wider text-zitro-teal">Submit Feedback</span>
-                        <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-zitro-navy mt-1">Write Your Review</h2>
-                    </div>
-
-                    <form id="zitro-review-form" class="space-y-5">
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <label for="review-client-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                                    Your Name / Couple / Brand *
-                                </label>
-                                <input type="text" id="review-client-name" required placeholder="e.g., Liam & Maya or Lumière Café" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
-                            </div>
-
-                            <div>
-                                <label for="review-project-type" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                                    Project Type *
-                                </label>
-                                <select id="review-project-type" required class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy bg-white focus:outline-none focus:border-zitro-blue">
-                                    <option value="Interactive Wedding / Event Microsite">Interactive Wedding / Event Microsite</option>
-                                    <option value="Business / Cafe Website">Business / Café Website</option>
-                                    <option value="Product Photography & Image Manipulation">Product Photography &amp; Image Manipulation</option>
-                                    <option value="Graphic Design & Print Collaterals">Graphic Design &amp; Print Collaterals</option>
-                                    <option value="Short-Form Video & Content Creation">Short-Form Video &amp; Content Creation</option>
-                                </select>
-                            </div>
-                        </div>
-
-                        <!-- Star Rating Selector -->
-                        <div>
-                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
-                                Overall Rating *
-                            </label>
-                            <div id="star-rating-group" class="flex items-center gap-2" role="radiogroup" aria-label="Rating out of 5 stars">
-                                <button type="button" data-rating="1" aria-label="1 star" class="star-btn w-11 h-11 rounded-xl border border-amber-300 bg-amber-50 text-[#BA9731] text-xl flex items-center justify-center transition-all">&#9733;</button>
-                                <button type="button" data-rating="2" aria-label="2 stars" class="star-btn w-11 h-11 rounded-xl border border-amber-300 bg-amber-50 text-[#BA9731] text-xl flex items-center justify-center transition-all">&#9733;</button>
-                                <button type="button" data-rating="3" aria-label="3 stars" class="star-btn w-11 h-11 rounded-xl border border-amber-300 bg-amber-50 text-[#BA9731] text-xl flex items-center justify-center transition-all">&#9733;</button>
-                                <button type="button" data-rating="4" aria-label="4 stars" class="star-btn w-11 h-11 rounded-xl border border-amber-300 bg-amber-50 text-[#BA9731] text-xl flex items-center justify-center transition-all">&#9733;</button>
-                                <button type="button" data-rating="5" aria-label="5 stars" class="star-btn w-11 h-11 rounded-xl border border-amber-300 bg-amber-50 text-[#BA9731] text-xl flex items-center justify-center transition-all">&#9733;</button>
-                                <span id="rating-label" class="ml-2 text-xs font-semibold text-slate-600">5 out of 5 stars</span>
-                            </div>
-                            <input type="hidden" id="review-rating" value="5">
-                        </div>
-
-                        <!-- Review Message -->
-                        <div>
-                            <label for="review-message" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                                Your Review Message *
-                            </label>
-                            <textarea id="review-message" rows="4" required placeholder="Tell us about the process, communication, quality of output, or how it helped your event or brand..." class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue"></textarea>
-                        </div>
-
-                        <!-- Feedback Alert Box -->
-                        <div id="review-feedback" class="hidden rounded-xl p-4 text-sm font-medium"></div>
-
-                        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
-                            <button type="submit" id="review-submit-btn" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-md hover:shadow-lg transition-all">
-                                <span>Submit Review</span>
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                                </svg>
-                            </button>
-
-                            <a href="index.html#portfolio" class="text-xs font-semibold text-slate-500 hover:text-zitro-blue transition-colors">
-                                &larr; Back to Portfolio Showcase
-                            </a>
-                        </div>
-                    </form>
-                </div>
-
             </div>
         </div>
     </main>
@@ -275,7 +198,7 @@
     <!-- =========================================================
          3. SLEEK DARK FOOTER (#060911)
     ========================================================== -->
-    <footer class="bg-[#060911] text-slate-400 pt-14 pb-10 border-t border-slate-800/80 mt-auto">
+    <footer class="bg-[#060911] text-slate-400 pt-12 pb-10 border-t border-slate-800/80 mt-auto">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pb-8 border-b border-slate-800/80">
                 <a href="index.html#home" class="flex items-center gap-3">
@@ -288,9 +211,10 @@
 
                 <div class="flex flex-wrap items-center gap-6 text-xs sm:text-sm">
                     <a href="index.html" class="hover:text-white transition-colors">Home</a>
+                    <a href="index.html#services" class="hover:text-white transition-colors">Services</a>
+                    <a href="index.html#portfolio" class="hover:text-white transition-colors">Portfolio</a>
                     <a href="microsites.html" class="hover:text-white transition-colors">Microsites</a>
                     <a href="product-shoots.html" class="hover:text-white transition-colors">Product Shoots</a>
-                    <a href="index.html#contact" class="hover:text-white transition-colors">Start a Project</a>
                 </div>
             </div>
 
@@ -302,14 +226,10 @@
     </footer>
 
     <!-- =========================================================
-         4. JAVASCRIPT INTERACTIVITY + GOOGLE SHEETS SYNC
+         4. MOBILE MENU SCRIPT
     ========================================================== -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            // 1. REPLACE WITH YOUR DEPLOYED GOOGLE APPS SCRIPT WEB APP URL (/exec)
-            const APPS_SCRIPT_URL = "PASTE_YOUR_DEPLOYED_WEB_APP_URL_HERE";
-
-            // 2. Mobile Menu Toggle
             const mobileMenuBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
             const hamburgerIcon = document.getElementById('hamburger-icon');
@@ -321,112 +241,6 @@
                     mobileMenu.classList.toggle('hidden');
                     if (hamburgerIcon) hamburgerIcon.classList.toggle('hidden', !isHidden);
                     if (closeIcon) closeIcon.classList.toggle('hidden', isHidden);
-                });
-            }
-
-            // 3. Star Rating & Live Preview Sync
-            const starButtons = document.querySelectorAll('.star-btn');
-            const ratingInput = document.getElementById('review-rating');
-            const ratingLabel = document.getElementById('rating-label');
-            const previewStars = document.getElementById('preview-stars');
-            const previewClient = document.getElementById('preview-client');
-            const previewProject = document.getElementById('preview-project');
-            const previewMessage = document.getElementById('preview-message');
-
-            const clientInput = document.getElementById('review-client-name');
-            const projectSelect = document.getElementById('review-project-type');
-            const messageTextarea = document.getElementById('review-message');
-
-            function updateStarUI(rating) {
-                const activeRating = Math.min(5, Math.max(1, Number(rating) || 5));
-                if (ratingInput) ratingInput.value = String(activeRating);
-                if (ratingLabel) ratingLabel.textContent = `${activeRating} out of 5 stars`;
-                if (previewStars) previewStars.textContent = "★".repeat(activeRating) + "☆".repeat(5 - activeRating);
-
-                starButtons.forEach(btn => {
-                    const btnVal = Number(btn.dataset.rating);
-                    if (btnVal <= activeRating) {
-                        btn.className = "star-btn w-11 h-11 rounded-xl border border-amber-300 bg-amber-50 text-[#BA9731] text-xl flex items-center justify-center transition-all";
-                    } else {
-                        btn.className = "star-btn w-11 h-11 rounded-xl border border-slate-200 bg-slate-50 text-slate-300 text-xl flex items-center justify-center transition-all";
-                    }
-                });
-            }
-
-            starButtons.forEach(btn => {
-                btn.addEventListener('click', () => updateStarUI(btn.dataset.rating));
-            });
-            updateStarUI(5);
-
-            function updateLivePreview() {
-                if (previewClient && clientInput) {
-                    previewClient.textContent = clientInput.value.trim() || "Your Name / Couple / Brand";
-                }
-                if (previewProject && projectSelect) {
-                    previewProject.textContent = projectSelect.value;
-                }
-                if (previewMessage && messageTextarea) {
-                    const cleanMsg = messageTextarea.value.trim() || "Clean design, fast turnaround, and very easy to collaborate with from start to finish.";
-                    previewMessage.innerHTML = `&ldquo;${cleanMsg.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")}&rdquo;`;
-                }
-            }
-
-            if (clientInput) clientInput.addEventListener('input', updateLivePreview);
-            if (projectSelect) projectSelect.addEventListener('change', updateLivePreview);
-            if (messageTextarea) messageTextarea.addEventListener('input', updateLivePreview);
-
-            // 4. Form Submission (doPost -> Reviews tab)
-            const reviewForm = document.getElementById('zitro-review-form');
-            const submitBtn = document.getElementById('review-submit-btn');
-            const feedbackBox = document.getElementById('review-feedback');
-
-            if (reviewForm) {
-                reviewForm.addEventListener('submit', async (e) => {
-                    e.preventDefault();
-
-                    const payload = {
-                        type: "review",
-                        submittedAt: new Date().toISOString(),
-                        clientName: clientInput ? clientInput.value.trim() : "",
-                        projectType: projectSelect ? projectSelect.value : "",
-                        rating: ratingInput ? ratingInput.value : "5",
-                        message: messageTextarea ? messageTextarea.value.trim() : ""
-                    };
-
-                    if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.includes("PASTE_YOUR")) {
-                        feedbackBox.className = "rounded-xl p-4 text-sm font-medium bg-amber-50 text-amber-800 border border-amber-200";
-                        feedbackBox.textContent = "Setup note: Paste your deployed Apps Script Web App URL in APPS_SCRIPT_URL inside review.html to save reviews to Google Sheets.";
-                        feedbackBox.classList.remove('hidden');
-                        return;
-                    }
-
-                    submitBtn.disabled = true;
-                    submitBtn.classList.add('opacity-70', 'cursor-not-allowed');
-                    submitBtn.querySelector('span').textContent = "Submitting Review...";
-
-                    try {
-                        await fetch(APPS_SCRIPT_URL, {
-                            method: "POST",
-                            mode: "no-cors",
-                            headers: { "Content-Type": "text/plain;charset=utf-8" },
-                            body: JSON.stringify(payload)
-                        });
-
-                        feedbackBox.className = "rounded-xl p-4 text-sm font-medium bg-teal-50 text-teal-800 border border-teal-200";
-                        feedbackBox.textContent = "Maraming salamat! Your review has been submitted and will appear on the site once approved.";
-                        feedbackBox.classList.remove('hidden');
-                        reviewForm.reset();
-                        updateStarUI(5);
-                        updateLivePreview();
-                    } catch (err) {
-                        feedbackBox.className = "rounded-xl p-4 text-sm font-medium bg-rose-50 text-rose-800 border border-rose-200";
-                        feedbackBox.textContent = "Hindi naipadala ang review dahil sa network error. Pakisubukan ulit.";
-                        feedbackBox.classList.remove('hidden');
-                    } finally {
-                        submitBtn.disabled = false;
-                        submitBtn.classList.remove('opacity-70', 'cursor-not-allowed');
-                        submitBtn.querySelector('span').textContent = "Submit Review";
-                    }
                 });
             }
         });

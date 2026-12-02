@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Interactive Microsites &amp; Web Builds | Zitro Digital Solutions</title>
+    <title>Under Upgrade | Zitro Digital Solutions</title>
 
     <!-- Google Fonts: Plus Jakarta Sans & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,8 +36,7 @@
                         }
                     },
                     boxShadow: {
-                        'soft': '0 10px 40px -10px rgba(15, 23, 42, 0.06)',
-                        'card-hover': '0 20px 40px -12px rgba(37, 99, 235, 0.12)',
+                        'soft': '0 10px 40px -10px rgba(15, 23, 42, 0.08)',
                     }
                 }
             }
@@ -53,6 +52,13 @@
         }
         h1, h2, h3, h4, .font-heading {
             font-family: 'Plus Jakarta Sans', 'sans-serif';
+        }
+        @keyframes subtlePulse {
+            0%, 100% { transform: scale(1); opacity: 0.9; }
+            50% { transform: scale(1.08); opacity: 1; }
+        }
+        .animate-polish {
+            animation: subtlePulse 2.8s ease-in-out infinite;
         }
     </style>
 </head>
@@ -81,17 +87,14 @@
                     <a href="index.html#home" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Home</a>
                     <a href="index.html#services" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Services</a>
                     <a href="index.html#portfolio" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Portfolio</a>
-                    <a href="microsites.html" class="text-sm font-semibold text-[#BA9731] transition-colors">Microsites</a>
+                    <a href="microsites.html" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Microsites</a>
                     <a href="product-shoots.html" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Product Shoots</a>
                 </nav>
 
                 <!-- Desktop CTA Button -->
                 <div class="hidden md:flex items-center">
-                    <a href="index.html#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm hover:shadow-md transition-all duration-200">
-                        Start a Project
-                        <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                        </svg>
+                    <a href="index.html#portfolio" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm hover:shadow-md transition-all duration-200">
+                        Explore Work
                     </a>
                 </div>
 
@@ -114,158 +117,88 @@
             <a href="index.html#home" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Home</a>
             <a href="index.html#services" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Services</a>
             <a href="index.html#portfolio" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Portfolio</a>
-            <a href="microsites.html" class="block px-4 py-3 rounded-xl text-base font-semibold text-[#BA9731] bg-slate-800/60">Microsites</a>
+            <a href="microsites.html" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Microsites</a>
             <a href="product-shoots.html" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Product Shoots</a>
             <div class="pt-2">
-                <a href="index.html#contact" class="w-full flex items-center justify-center px-5 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm">
-                    Start a Project
+                <a href="index.html#portfolio" class="w-full flex items-center justify-center px-5 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm">
+                    Explore Work
                 </a>
             </div>
         </div>
     </header>
 
     <!-- =========================================================
-         2. PAGE HERO BANNER
+         2. ELEGANT MAINTENANCE & REBUILD CARD
     ========================================================== -->
-    <section class="relative bg-zitro-slate text-white py-16 lg:py-20 border-b border-slate-800 overflow-hidden">
-        <div class="absolute -top-24 right-0 w-96 h-96 bg-[#BA9731]/15 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute -bottom-24 left-0 w-96 h-96 bg-zitro-teal/15 rounded-full blur-3xl pointer-events-none"></div>
+    <main class="flex-1 flex items-center justify-center py-16 lg:py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <!-- Soft Ambient Accents -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#BA9731]/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-zitro-teal/10 rounded-full blur-3xl pointer-events-none"></div>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="max-w-3xl">
-                <a href="index.html#portfolio" class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-300 hover:text-[#BA9731] transition-colors mb-5">
-                    <span>&larr; Back to Main Portfolio</span>
-                </a>
+        <div class="max-w-3xl w-full relative z-10">
+            <div class="bg-zitro-slate text-white rounded-3xl p-8 sm:p-12 lg:p-14 border border-[#BA9731]/35 shadow-2xl relative overflow-hidden">
+                <!-- Subtle Gold & Teal Inner Glow -->
+                <div class="absolute -top-28 right-0 w-72 h-72 bg-[#BA9731]/15 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-28 left-0 w-72 h-72 bg-zitro-teal/15 rounded-full blur-3xl pointer-events-none"></div>
 
-                <div class="block">
-                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-[#BA9731]/35 mb-4">
-                        <span class="w-2 h-2 rounded-full bg-zitro-teal"></span>
+                <div class="relative z-10 text-center max-w-2xl mx-auto">
+                    <!-- Status Pill -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-[#BA9731]/35 mb-6">
+                        <span class="w-2.5 h-2.5 rounded-full bg-[#BA9731] animate-polish"></span>
                         <span class="text-xs font-bold tracking-widest uppercase text-[#BA9731]">
-                            Interactive Microsites &amp; Web Builds
+                            Currently Improving &amp; Rebuilding
                         </span>
-                    </span>
-                </div>
-
-                <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-[1.15] mb-4">
-                    Custom Couple Microsites &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#BA9731] to-teal-300">Boutique Brand Websites</span>
-                </h1>
-
-                <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
-                    Explore live builds crafted for weddings, events, cafés, and creative shops—complete with animated opening gates, live countdowns, Google Sheets RSVP tracking, and mobile-first layouts.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- =========================================================
-         3. MAIN ARCHIVE GALLERY + FILTERS
-    ========================================================== -->
-    <main class="flex-1 py-14 lg:py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-            <!-- Filter Bar & Search Input -->
-            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-xs mb-10 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-                <!-- Dynamic Category Pills -->
-                <div id="category-filters" class="flex flex-wrap items-center gap-2">
-                    <button type="button" data-category="ALL" class="filter-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-zitro-slate text-white border border-zitro-slate transition-all">
-                        All Builds
-                    </button>
-                </div>
-
-                <!-- Search Input -->
-                <div class="relative w-full md:w-72">
-                    <input type="text" id="microsite-search" placeholder="Search microsite or brand..." class="w-full rounded-xl border border-slate-300 pl-10 pr-4 py-2 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
-                    <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"></path>
-                    </svg>
-                </div>
-            </div>
-
-            <!-- Count Indicator -->
-            <div class="flex items-center justify-between mb-6">
-                <p id="results-count" class="text-xs sm:text-sm font-medium text-slate-500">
-                    Showing 4 live websites
-                </p>
-                <span class="text-xs text-slate-400">Click any preview card to open the live build</span>
-            </div>
-
-            <!-- Microsites Grid -->
-            <div id="archive-microsites-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8"></div>
-
-            <!-- Empty State (Shown only if search/filter matches 0 items) -->
-            <div id="empty-state" class="hidden text-center bg-white rounded-3xl p-12 border border-slate-200/90 shadow-xs">
-                <h3 class="font-heading text-xl font-bold text-zitro-navy mb-2">No matching microsites found</h3>
-                <p class="text-sm text-slate-500 mb-5">Try clearing your search keyword or switching back to all categories.</p>
-                <button type="button" id="reset-filters-btn" class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover transition-colors">
-                    Show All Builds
-                </button>
-            </div>
-
-            <!-- Included Features Strip -->
-            <div class="mt-16 bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200/90 shadow-soft">
-                <div class="max-w-2xl mb-8">
-                    <span class="text-xs font-bold uppercase tracking-widest text-zitro-teal">What Can Be Included</span>
-                    <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-zitro-navy mt-1">
-                        Built for Smooth Guest &amp; Customer Experience
-                    </h2>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
-                        <span class="text-xs font-bold text-[#9A7A1E] uppercase tracking-wider">01 &bull; First Impression</span>
-                        <h3 class="font-heading font-bold text-base text-zitro-navy mt-1.5 mb-1">Envelope Splash Gate</h3>
-                        <p class="text-xs text-slate-600 leading-relaxed">Custom wax-seal opening animation tailored to your motif and couple monogram.</p>
                     </div>
 
-                    <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
-                        <span class="text-xs font-bold text-zitro-blue uppercase tracking-wider">02 &bull; Live Tracking</span>
-                        <h3 class="font-heading font-bold text-base text-zitro-navy mt-1.5 mb-1">Google Sheets RSVP</h3>
-                        <p class="text-xs text-slate-600 leading-relaxed">Guest responses, headcount, and notes logged automatically to your own Google Sheet.</p>
-                    </div>
+                    <!-- Main Editorial Heading -->
+                    <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-[1.15] mb-5">
+                        A Quick Behind-the-Scenes <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#BA9731] to-teal-300">Polish &amp; Upgrade</span>
+                    </h1>
 
-                    <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
-                        <span class="text-xs font-bold text-zitro-teal uppercase tracking-wider">03 &bull; Event Guide</span>
-                        <h3 class="font-heading font-bold text-base text-zitro-navy mt-1.5 mb-1">Maps, Dress Code &amp; Timeline</h3>
-                        <p class="text-xs text-slate-600 leading-relaxed">One-tap venue directions, entourage showcase, and clear program schedule.</p>
-                    </div>
-
-                    <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
-                        <span class="text-xs font-bold text-zitro-navy uppercase tracking-wider">04 &bull; Speed &amp; Hosting</span>
-                        <h3 class="font-heading font-bold text-base text-zitro-navy mt-1.5 mb-1">Fast Mobile-First Link</h3>
-                        <p class="text-xs text-slate-600 leading-relaxed">Lightweight, share-ready link optimized for Messenger, Viber, and mobile browsers.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Bottom Conversion Banner -->
-            <div class="mt-12 rounded-3xl bg-zitro-slate text-white p-8 sm:p-10 border border-[#BA9731]/35 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
-                <div class="max-w-xl">
-                    <span class="text-xs font-bold uppercase tracking-widest text-[#BA9731]">Want One Built for Your Event or Brand?</span>
-                    <h2 class="font-heading text-2xl sm:text-3xl font-extrabold mt-1 mb-2">
-                        Let’s Launch Your Custom Microsite
-                    </h2>
-                    <p class="text-sm sm:text-base text-slate-300">
-                        Use our interactive scope estimator to pick your style and add-ons, and we’ll send a tailored proposal.
+                    <!-- Core Message -->
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-4">
+                        We are currently improving and rebuilding this page to make it faster, cleaner, and even more helpful. Sorry for the inconvenience—good craft takes a little extra care.
                     </p>
-                </div>
 
-                <div class="flex flex-col sm:flex-row gap-3 shrink-0">
-                    <a href="index.html#contact" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-md transition-colors">
-                        Estimate &amp; Inquire Now &rarr;
-                    </a>
-                    <a href="review.html" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-[#BA9731] bg-white/5 hover:bg-white/10 border border-[#BA9731]/40 transition-colors">
-                        Leave a Review &#8599;
-                    </a>
+                    <!-- Lighthearted / Engaging Touch -->
+                    <p class="text-sm text-slate-400 italic mb-8">
+                        Think of this as a brief wardrobe change before stepping back onto the stage.
+                    </p>
+
+                    <!-- Mini Progress / Care Strip -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 text-left mb-9">
+                        <div class="p-4 rounded-2xl bg-white/5 border border-slate-800/90">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-[#BA9731] block">01 &bull; Refinements</span>
+                            <span class="text-xs sm:text-sm font-semibold text-white mt-0.5 block">Smoother Layout &amp; UX</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white/5 border border-slate-800/90">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-zitro-teal block">02 &bull; Upgrades</span>
+                            <span class="text-xs sm:text-sm font-semibold text-white mt-0.5 block">Fresh Features &amp; Polish</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white/5 border border-slate-800/90">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-blue-400 block">03 &bull; Return</span>
+                            <span class="text-xs sm:text-sm font-semibold text-white mt-0.5 block">Back Live Shortly</span>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                        <a href="index.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-md hover:shadow-lg transition-all">
+                            <span>&larr; Back to Home</span>
+                        </a>
+                        <a href="index.html#portfolio" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-[#BA9731] bg-white/5 hover:bg-white/10 border border-[#BA9731]/40 transition-colors">
+                            <span>Browse Portfolio</span>
+                        </a>
+                    </div>
                 </div>
             </div>
-
         </div>
     </main>
 
     <!-- =========================================================
-         4. SLEEK DARK FOOTER (#060911)
+         3. SLEEK DARK FOOTER (#060911)
     ========================================================== -->
-    <footer class="bg-[#060911] text-slate-400 pt-14 pb-10 border-t border-slate-800/80 mt-auto">
+    <footer class="bg-[#060911] text-slate-400 pt-12 pb-10 border-t border-slate-800/80 mt-auto">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pb-8 border-b border-slate-800/80">
                 <a href="index.html#home" class="flex items-center gap-3">
@@ -278,10 +211,10 @@
 
                 <div class="flex flex-wrap items-center gap-6 text-xs sm:text-sm">
                     <a href="index.html" class="hover:text-white transition-colors">Home</a>
-                    <a href="microsites.html" class="text-[#BA9731] font-semibold">Microsites</a>
+                    <a href="index.html#services" class="hover:text-white transition-colors">Services</a>
+                    <a href="index.html#portfolio" class="hover:text-white transition-colors">Portfolio</a>
+                    <a href="microsites.html" class="hover:text-white transition-colors">Microsites</a>
                     <a href="product-shoots.html" class="hover:text-white transition-colors">Product Shoots</a>
-                    <a href="review.html" class="hover:text-white transition-colors">Leave a Review</a>
-                    <a href="index.html#contact" class="hover:text-white transition-colors">Start a Project</a>
                 </div>
             </div>
 
@@ -293,50 +226,10 @@
     </footer>
 
     <!-- =========================================================
-         5. JAVASCRIPT: GOOGLE SHEETS SYNC + FILTERING
+         4. MOBILE MENU SCRIPT
     ========================================================== -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            // 1. REPLACE WITH YOUR DEPLOYED GOOGLE APPS SCRIPT WEB APP URL (/exec)
-            const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwDjdSZcWQsw9dYsLfCVF-zkzVgUin7xaWlpB_0IQHnVyml201VobDK3oHxT1utcsHVQw/exec";
-
-            // Built-in Fallback Data (Matches your 4 live projects if Sheet is offline/unconfigured)
-            const FALLBACK_MICROSITES = [
-                {
-                    Title: "Liam & Maya Interactive Wedding Microsite",
-                    Category: "Interactive Microsite",
-                    LiveUrl: "https://zitrodigital.github.io/liamandmaya/",
-                    PreviewImage: "screenshots/liamandmaya-preview.jpg",
-                    Description: "An editorial interactive wedding microsite featuring an animated envelope opening gate, live countdown, wedding party, schedule, and RSVP.",
-                    Order: 1
-                },
-                {
-                    Title: "Z Creations Invitations & Print",
-                    Category: "Brand & Print Catalog",
-                    LiveUrl: "https://zitrodigital.github.io/zcreations/",
-                    PreviewImage: "screenshots/zcreations-preview.jpg",
-                    Description: "Custom event invitations, occasion stationery, and print-ready layouts built for smooth client orders and visual presentation.",
-                    Order: 2
-                },
-                {
-                    Title: "Miguel & Isabella Interactive Wedding Microsite",
-                    Category: "Interactive Microsite",
-                    LiveUrl: "https://zitrodigital.github.io/weddingsite/",
-                    PreviewImage: "screenshots/weddingsite-preview.jpg",
-                    Description: "What started as a chance coffee-shop conversation during a rainy afternoon in 2019 turned into seven years of shared dreams, Sunday drives, and quiet mornings.",
-                    Order: 3
-                },
-                {
-                    Title: "Lumière Pastries and Cafe",
-                    Category: "Café & Hospitality Web",
-                    LiveUrl: "https://lumierepastriesandcafe.netlify.app",
-                    PreviewImage: "screenshots/lumiere-preview.jpg",
-                    Description: "A warm, inviting café web presence paired with pastry, coffee, and dessert photography and branded mockups.",
-                    Order: 4
-                }
-            ];
-
-            // Mobile Menu Toggle
             const mobileMenuBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
             const hamburgerIcon = document.getElementById('hamburger-icon');
@@ -350,172 +243,6 @@
                     if (closeIcon) closeIcon.classList.toggle('hidden', isHidden);
                 });
             }
-
-            // State
-            let allMicrosites = [...FALLBACK_MICROSITES];
-            let activeCategory = "ALL";
-            let searchQuery = "";
-
-            const gridEl = document.getElementById('archive-microsites-grid');
-            const filtersEl = document.getElementById('category-filters');
-            const searchInput = document.getElementById('microsite-search');
-            const resultsCountEl = document.getElementById('results-count');
-            const emptyStateEl = document.getElementById('empty-state');
-            const resetFiltersBtn = document.getElementById('reset-filters-btn');
-
-            function escapeHtml(str) {
-                return String(str || "")
-                    .replace(/&/g, "&amp;")
-                    .replace(/</g, "&lt;")
-                    .replace(/>/g, "&gt;")
-                    .replace(/"/g, "&quot;")
-                    .replace(/'/g, "&#39;");
-            }
-
-            function buildCategoryPills() {
-                if (!filtersEl) return;
-                const categories = Array.from(
-                    new Set(allMicrosites.map(m => String(m.Category || "Interactive Microsite").trim()).filter(Boolean))
-                );
-
-                const buttons = [
-                    { label: "All Builds", value: "ALL" },
-                    ...categories.map(cat => ({ label: cat, value: cat }))
-                ];
-
-                filtersEl.innerHTML = buttons.map(btn => {
-                    const isActive = activeCategory === btn.value;
-                    const cls = isActive
-                        ? "filter-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-zitro-slate text-white border border-zitro-slate transition-all"
-                        : "filter-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 border border-transparent transition-all";
-                    return `<button type="button" data-category="${escapeHtml(btn.value)}" class="${cls}">${escapeHtml(btn.label)}</button>`;
-                }).join('');
-
-                filtersEl.querySelectorAll('.filter-pill').forEach(pill => {
-                    pill.addEventListener('click', () => {
-                        activeCategory = pill.dataset.category || "ALL";
-                        buildCategoryPills();
-                        renderMicrosites();
-                    });
-                });
-            }
-
-            function renderMicrosites() {
-                if (!gridEl) return;
-
-                const q = searchQuery.toLowerCase();
-                const filtered = allMicrosites.filter(item => {
-                    const cat = String(item.Category || "Interactive Microsite").trim();
-                    const matchesCat = activeCategory === "ALL" || cat === activeCategory;
-                    const matchesQuery = !q ||
-                        String(item.Title || "").toLowerCase().includes(q) ||
-                        String(item.Description || "").toLowerCase().includes(q) ||
-                        cat.toLowerCase().includes(q);
-                    return matchesCat && matchesQuery;
-                });
-
-                if (resultsCountEl) {
-                    resultsCountEl.textContent = `Showing ${filtered.length} ${filtered.length === 1 ? 'live website' : 'live websites'}`;
-                }
-
-                if (filtered.length === 0) {
-                    gridEl.innerHTML = "";
-                    if (emptyStateEl) emptyStateEl.classList.remove('hidden');
-                    return;
-                }
-
-                if (emptyStateEl) emptyStateEl.classList.add('hidden');
-
-                gridEl.innerHTML = filtered.map(item => {
-                    const title = escapeHtml(item.Title);
-                    const category = escapeHtml(item.Category || "Interactive Microsite");
-                    const liveUrl = escapeHtml(item.LiveUrl || "index.html#contact");
-                    const cleanHost = String(item.LiveUrl || "").replace(/^https?:\/\//i, '');
-                    const previewImg = escapeHtml(item.PreviewImage || "https://placehold.co/960x600/090D16/BA9731?text=Preview");
-                    const desc = escapeHtml(item.Description || "");
-                    const isExternal = /^https?:\/\//i.test(String(item.LiveUrl || ""));
-                    const targetAttr = isExternal ? 'target="_blank" rel="noopener noreferrer"' : '';
-
-                    return `
-                        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 hover:border-zitro-blue/40 shadow-xs hover:shadow-card-hover transition-all duration-300 flex flex-col justify-between">
-                            <div>
-                                <div class="mb-5 rounded-xl border border-slate-200 overflow-hidden bg-slate-900 shadow-xs">
-                                    <div class="bg-slate-800 px-3 py-2 flex items-center justify-between gap-2 border-b border-slate-700/80">
-                                        <div class="flex items-center gap-1.5">
-                                            <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
-                                            <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
-                                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
-                                        </div>
-                                        <span class="text-[10px] text-slate-300 truncate font-mono">${escapeHtml(cleanHost)}</span>
-                                        <a href="${liveUrl}" ${targetAttr} class="text-[10px] font-semibold text-[#BA9731] hover:underline shrink-0">Open &#8599;</a>
-                                    </div>
-                                    <a href="${liveUrl}" ${targetAttr} class="block relative aspect-[16/10] w-full bg-slate-100 overflow-hidden group">
-                                        <img src="${previewImg}" alt="${title}" onerror="this.src='https://placehold.co/960x600/090D16/BA9731?text=${encodeURIComponent(item.Title || 'Preview')}'" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
-                                        <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-zitro-slate/90 text-white text-xs font-semibold border border-[#BA9731]/50 shadow-sm group-hover:bg-zitro-blue transition-colors">
-                                            Live Preview &#8599;
-                                        </span>
-                                    </a>
-                                </div>
-                                <h3 class="font-heading text-2xl font-bold text-zitro-navy mb-2">${title}</h3>
-                                <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">${desc}</p>
-                            </div>
-                            <div class="pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
-                                <span class="text-xs font-semibold text-zitro-teal">${category}</span>
-                                <div class="flex items-center gap-4">
-                                    <a href="index.html#contact" class="text-xs font-medium text-slate-500 hover:text-zitro-navy">Request Similar</a>
-                                    <a href="${liveUrl}" ${targetAttr} class="text-xs font-semibold text-zitro-blue hover:underline">Visit Live Site &#8599;</a>
-                                </div>
-                            </div>
-                        </div>
-                    `;
-                }).join('');
-            }
-
-            if (searchInput) {
-                searchInput.addEventListener('input', (e) => {
-                    searchQuery = e.target.value.trim();
-                    renderMicrosites();
-                });
-            }
-
-            if (resetFiltersBtn) {
-                resetFiltersBtn.addEventListener('click', () => {
-                    activeCategory = "ALL";
-                    searchQuery = "";
-                    if (searchInput) searchInput.value = "";
-                    buildCategoryPills();
-                    renderMicrosites();
-                });
-            }
-
-            // Initial render using fallback data
-            buildCategoryPills();
-            renderMicrosites();
-
-            // Fetch full Microsites list from Google Sheets (doGet?type=microsites)
-            async function loadAllMicrositesFromSheet() {
-                if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.includes("PASTE_YOUR")) return;
-
-                try {
-                    const res = await fetch(`${APPS_SCRIPT_URL}?type=microsites`);
-                    const json = await res.json();
-                    if (json.status === "success" && json.data && Array.isArray(json.data.microsites)) {
-                        const validRows = json.data.microsites
-                            .filter(item => item.Title && String(item.Title).trim() !== "")
-                            .sort((a, b) => (Number(a.Order) || 999) - (Number(b.Order) || 999));
-
-                        if (validRows.length > 0) {
-                            allMicrosites = validRows;
-                            buildCategoryPills();
-                            renderMicrosites();
-                        }
-                    }
-                } catch (err) {
-                    // Keep fallback data silently if request fails
-                }
-            }
-
-            loadAllMicrositesFromSheet();
         });
     </script>
 </body>
