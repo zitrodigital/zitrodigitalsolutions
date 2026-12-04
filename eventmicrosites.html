@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Microsites | Interactive Wedding Websites by Zitro Digital Solutions</title>
+    <meta name="description" content="Give your guests a beautiful place to experience your wedding. Explore custom interactive wedding microsites with RSVP, event details, photo galleries, countdowns, and mobile-friendly design by Zitro Digital Solutions.">
+    <meta name="theme-color" content="#090D16">
+    <meta property="og:title" content="A Wedding Invitation That Feels Like You | Zitro Digital Solutions">
+    <meta property="og:description" content="A thoughtful, interactive wedding website for your story, celebration details, and guest RSVP.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        zitro: {
+                            white: '#FFFFFF',
+                            offwhite: '#F8FAFC',
+                            navy: '#0F172A',
+                            slate: '#090D16',
+                            gold: '#BA9731',
+                            blue: '#2563EB',
+                            blueHover: '#1D4ED8',
+                            teal: '#0D9488',
+                            tealLight: '#CCFBF1',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(15, 23, 42, 0.06)',
+                        'card-hover': '0 20px 40px -12px rgba(37, 99, 235, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #0F172A;
+            background-color: #F8FAFC;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Plus Jakarta Sans', 'sans-serif';
+        }
+        html { scroll-padding-top: 6rem; }
+        .eyebrow { letter-spacing: .2em; }
+        .wedding-grain {
+            background-image: radial-gradient(rgba(255,255,255,.12) .65px, transparent .65px);
+            background-size: 8px 8px;
+        }
+        .image-lift img { transition: transform .7s cubic-bezier(.2,.7,.2,1); }
+        .image-lift:hover img { transform: scale(1.035); }
+        .soft-ring { box-shadow: 0 0 0 1px rgba(186,151,49,.18), 0 24px 70px rgba(0,0,0,.18); }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-zitro-blue selection:text-white flex flex-col min-h-screen">
+
+    <!-- =========================================================
+         1. NAVIGATION BAR (Sticky Top)
+    ========================================================== -->
+    <header id="navbar" class="sticky top-0 z-50 w-full bg-zitro-slate/95 backdrop-blur-md border-b border-slate-800/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+
+                <!-- Brand Logo -->
+                <a href="index.html#home" class="flex items-center gap-3 group focus:outline-none">
+                    <img src="logo.png" alt="Zitro Digital Solutions Logo" onerror="this.src='https://placehold.co/80x80/090D16/BA9731?text=Z'" class="h-10 w-10 object-contain rounded-xl group-hover:scale-105 transition-transform">
+                    <div class="flex flex-col leading-none">
+                        <span class="font-heading font-extrabold text-lg sm:text-xl tracking-tight text-[#BA9731] flex items-center">
+                            ZITRO DIGITAL
+                        </span>
+                        <span class="text-[10px] font-bold tracking-[0.22em] uppercase text-white mt-0.5">SOLUTIONS</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="index.html#home" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Home</a>
+                    <a href="index.html#services" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Services</a>
+                    <a href="index.html#portfolio" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Portfolio</a>
+                    <a href="eventmicrosites.html" class="text-sm font-semibold text-[#BA9731] transition-colors">Wedding Microsites</a>
+                    <a href="product-shoots.html" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Product Shoots</a>
+                </nav>
+
+                <!-- Desktop CTA Button -->
+                <div class="hidden md:flex items-center">
+                    <a href="index.html#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm hover:shadow-md transition-all duration-200">
+                        Start a Project
+                        <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="p-2.5 rounded-xl text-white hover:text-[#BA9731] hover:bg-slate-800/80 focus:outline-none transition-colors">
+                        <svg id="hamburger-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                        <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-zitro-slate border-b border-slate-800/80 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="index.html#home" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Home</a>
+            <a href="index.html#services" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Services</a>
+            <a href="index.html#portfolio" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Portfolio</a>
+            <a href="eventmicrosites.html" class="block px-4 py-3 rounded-xl text-base font-semibold text-[#BA9731] bg-slate-800/60">Wedding Microsites</a>
+            <a href="product-shoots.html" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Product Shoots</a>
+            <div class="pt-2">
+                <a href="index.html#contact" class="w-full flex items-center justify-center px-5 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm">
+                    Start a Project
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================
+         2. WEDDING MICROSITE LANDING PAGE
+    ========================================================== -->
+    <main class="flex-1">
+
+        <!-- HERO -->
+        <section class="relative overflow-hidden bg-[#090D16] text-white">
+            <div class="absolute inset-0 wedding-grain opacity-30 pointer-events-none"></div>
+            <div class="absolute -top-40 -right-24 w-[34rem] h-[34rem] rounded-full bg-[#BA9731]/10 blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-40 -left-24 w-[30rem] h-[30rem] rounded-full bg-rose-200/10 blur-3xl pointer-events-none"></div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16 lg:pt-16 lg:pb-24">
+                <a href="index.html#services" class="inline-flex items-center gap-2 text-xs font-semibold text-slate-400 hover:text-[#D8B96C] transition-colors mb-10">
+                    <span aria-hidden="true">&larr;</span> Back to Zitro Digital Solutions
+                </a>
+
+                <div class="grid lg:grid-cols-[.92fr_1.08fr] gap-12 lg:gap-16 items-center">
+                    <div class="max-w-xl">
+                        <span class="inline-flex items-center gap-2 rounded-full border border-[#BA9731]/35 bg-white/[.04] px-4 py-2 text-[10px] sm:text-xs font-bold uppercase eyebrow text-[#D8B96C] mb-6">
+                            <span class="w-1.5 h-1.5 rounded-full bg-[#D8B96C]"></span>
+                            Wedding Microsites by Zitro
+                        </span>
+                        <h1 class="font-heading text-4xl sm:text-5xl lg:text-[3.65rem] font-bold leading-[1.08] tracking-tight mb-6">
+                            Your love story deserves more than a link.
+                        </h1>
+                        <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8 max-w-lg">
+                            Bring your wedding invitation, story, and celebration details together in one beautiful, interactive website—thoughtfully designed for you and easy for your guests to use.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="index.html#contact" class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#BA9731] hover:bg-[#d0ad4c] text-[#090D16] px-6 py-4 text-sm font-bold shadow-lg transition-colors">
+                                Inquire About Your Wedding Website <span aria-hidden="true">&rarr;</span>
+                            </a>
+                            <a href="#featured-demo" class="inline-flex items-center justify-center rounded-xl border border-white/20 hover:border-[#BA9731]/70 hover:bg-white/5 px-6 py-4 text-sm font-semibold text-white transition-colors">
+                                Explore a Live Demo
+                            </a>
+                        </div>
+                        <div class="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-xs text-slate-400">
+                            <span class="inline-flex items-center gap-2"><span class="text-[#D8B96C]">✓</span> Designed around your story</span>
+                            <span class="inline-flex items-center gap-2"><span class="text-[#D8B96C]">✓</span> Mobile-friendly experience</span>
+                            <span class="inline-flex items-center gap-2"><span class="text-[#D8B96C]">✓</span> Convenient guest RSVP</span>
+                        </div>
+                    </div>
+
+                    <div class="relative max-w-2xl mx-auto w-full">
+                        <div class="absolute -inset-4 rounded-[2rem] border border-[#BA9731]/20 "></div>
+                        <a href="https://zitrodigital.github.io/liamandmaya/" target="_blank" rel="noopener noreferrer" class="image-lift soft-ring relative block overflow-hidden rounded-2xl bg-slate-800 border border-white/10">
+                            <img src="screenshots/liamandmaya-preview.jpg"
+                                 alt="Preview of the Liam and Maya interactive wedding microsite"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/1200x900/171923/D8B96C?text=Liam+%26+Maya+Wedding+Microsite';"
+                                 class="w-full aspect-[4/3] object-cover object-top">
+                            <div class="absolute inset-x-0 bottom-0 p-5 sm:p-7 bg-gradient-to-t from-[#090D16]/95 via-[#090D16]/45 to-transparent">
+                                <span class="text-[10px] font-bold uppercase eyebrow text-[#D8B96C]">Featured Wedding Website</span>
+                                <div class="flex items-end justify-between gap-4 mt-2">
+                                    <div>
+                                        <p class="font-heading text-2xl sm:text-3xl font-bold text-white">Liam &amp; Maya</p>
+                                        <p class="text-xs sm:text-sm text-slate-300 mt-1">A live interactive wedding experience</p>
+                                    </div>
+                                    <span class="shrink-0 w-11 h-11 rounded-full bg-white text-[#090D16] flex items-center justify-center text-xl" aria-hidden="true">↗</span>
+                                </div>
+                            </div>
+                        </a>
+                        <p class="text-center text-[11px] text-slate-500 mt-4">A sample project. Open the live demo to explore its guest experience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTRO / VALUE -->
+        <section class="bg-[#F8F6F1] py-16 sm:py-20">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+                <span class="text-[10px] sm:text-xs font-bold uppercase eyebrow text-[#9A7A1E]">A more personal way to invite</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-[#20221F] mt-4 mb-5 leading-tight">
+                    One thoughtful space for everything that makes your day yours.
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-3xl mx-auto">
+                    A wedding microsite is more than an online invitation. It gives your guests a place to discover your story, view the details of your celebration, find the venue, and send their RSVP—all through one shareable link.
+                </p>
+            </div>
+        </section>
+
+        <!-- FEATURED DEMO -->
+        <section id="featured-demo" class="bg-white py-16 sm:py-20 scroll-mt-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                    <div class="order-2 lg:order-1">
+                        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-xl bg-slate-100">
+                            <a href="https://zitrodigital.github.io/liamandmaya/" target="_blank" rel="noopener noreferrer" class="image-lift block">
+                                <img src="screenshots/liamandmaya-preview.jpg"
+                                     alt="Liam and Maya wedding microsite sample"
+                                     onerror="this.onerror=null;this.src='https://placehold.co/1200x900/F1EEE7/8B7545?text=Explore+the+Wedding+Demo';"
+                                     class="w-full aspect-[5/4] object-cover object-top">
+                            </a>
+                        </div>
+                        <div class="flex flex-wrap items-center justify-between gap-3 mt-4 text-xs text-slate-500">
+                            <span>Featured sample: Liam &amp; Maya</span>
+                            <a href="https://zitrodigital.github.io/liamandmaya/" target="_blank" rel="noopener noreferrer" class="font-bold text-[#8B6D20] hover:underline">Open live website ↗</a>
+                        </div>
+                    </div>
+                    <div class="order-1 lg:order-2 max-w-xl">
+                        <span class="text-[10px] sm:text-xs font-bold uppercase eyebrow text-[#9A7A1E]">See the experience</span>
+                        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-[#20221F] mt-4 mb-5 leading-tight">
+                            Meet the Liam &amp; Maya wedding microsite.
+                        </h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Explore a sample of how an invitation can unfold into a complete digital experience. From the first opening moment to the practical details guests need, every section has a purpose.
+                        </p>
+                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
+                            <li class="flex gap-3"><span class="text-[#9A7A1E] font-bold">01</span><span>An animated invitation opening experience</span></li>
+                            <li class="flex gap-3"><span class="text-[#9A7A1E] font-bold">02</span><span>Couple story and wedding celebration details</span></li>
+                            <li class="flex gap-3"><span class="text-[#9A7A1E] font-bold">03</span><span>Countdown, schedule, venue information, and RSVP</span></li>
+                        </ul>
+                        <a href="https://zitrodigital.github.io/liamandmaya/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl bg-[#20221F] hover:bg-[#343832] text-white px-6 py-3.5 text-sm font-semibold transition-colors">
+                            Experience the Live Demo <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="bg-[#F8F6F1] py-16 sm:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-10">
+                    <span class="text-[10px] sm:text-xs font-bold uppercase eyebrow text-[#9A7A1E]">Made around your celebration</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-bold text-[#20221F] mt-4 mb-4">The details, beautifully brought together.</h2>
+                    <p class="text-slate-600 leading-relaxed">Your microsite can be planned around the details that matter to you and the information your guests need. Features are discussed and confirmed during project planning.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <article class="bg-white rounded-2xl p-6 border border-[#E8E3D8]">
+                        <span class="text-2xl text-[#9A7A1E]">✧</span>
+                        <h3 class="font-heading font-bold text-lg text-[#20221F] mt-4 mb-2">A Personal Welcome</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">A custom opening screen or envelope-style reveal that sets the mood for your invitation.</p>
+                    </article>
+                    <article class="bg-white rounded-2xl p-6 border border-[#E8E3D8]">
+                        <span class="text-2xl text-[#9A7A1E]">♡</span>
+                        <h3 class="font-heading font-bold text-lg text-[#20221F] mt-4 mb-2">Your Story &amp; Photos</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Share your journey together through a couple introduction, selected photographs, and meaningful moments.</p>
+                    </article>
+                    <article class="bg-white rounded-2xl p-6 border border-[#E8E3D8]">
+                        <span class="text-2xl text-[#9A7A1E]">◷</span>
+                        <h3 class="font-heading font-bold text-lg text-[#20221F] mt-4 mb-2">Countdown &amp; Schedule</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Help guests keep the date in mind and know what to expect throughout your celebration.</p>
+                    </article>
+                    <article class="bg-white rounded-2xl p-6 border border-[#E8E3D8]">
+                        <span class="text-2xl text-[#9A7A1E]">⌖</span>
+                        <h3 class="font-heading font-bold text-lg text-[#20221F] mt-4 mb-2">Venue &amp; Guest Guide</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Present venue directions, dress code, entourage, and other helpful guest information in one place.</p>
+                    </article>
+                    <article class="bg-white rounded-2xl p-6 border border-[#E8E3D8]">
+                        <span class="text-2xl text-[#9A7A1E]">✓</span>
+                        <h3 class="font-heading font-bold text-lg text-[#20221F] mt-4 mb-2">Interactive RSVP</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Collect guest responses through an RSVP form, with Google Sheets integration available for response tracking.</p>
+                    </article>
+                    <article class="bg-white rounded-2xl p-6 border border-[#E8E3D8]">
+                        <span class="text-2xl text-[#9A7A1E]">↗</span>
+                        <h3 class="font-heading font-bold text-lg text-[#20221F] mt-4 mb-2">One Shareable Link</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">A mobile-friendly website link guests can open from their phones and revisit whenever they need the details.</p>
+                    </article>
+                </div>
+                <p class="text-xs text-slate-500 mt-6">Final features and integrations depend on the agreed project scope.</p>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="bg-white py-16 sm:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mx-auto text-center mb-12">
+                    <span class="text-[10px] sm:text-xs font-bold uppercase eyebrow text-[#9A7A1E]">From idea to invitation link</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-bold text-[#20221F] mt-4 mb-4">A clear, collaborative process.</h2>
+                    <p class="text-slate-600 leading-relaxed">We’ll work through the important details together, so you know what happens at every stage.</p>
+                </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="border-t-2 border-[#BA9731] pt-5">
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#9A7A1E]">Step 01</span>
+                        <h3 class="font-heading text-lg font-bold text-[#20221F] mt-2 mb-2">Share Your Vision</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Tell us your date, wedding style, preferred look, and the features you have in mind.</p>
+                    </div>
+                    <div class="border-t-2 border-[#BA9731] pt-5">
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#9A7A1E]">Step 02</span>
+                        <h3 class="font-heading text-lg font-bold text-[#20221F] mt-2 mb-2">Plan the Details</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">We’ll confirm the scope, content requirements, timeline, and project proposal before work begins.</p>
+                    </div>
+                    <div class="border-t-2 border-[#BA9731] pt-5">
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#9A7A1E]">Step 03</span>
+                        <h3 class="font-heading text-lg font-bold text-[#20221F] mt-2 mb-2">Design &amp; Review</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Your microsite is built for review, with agreed revisions and content checks along the way.</p>
+                    </div>
+                    <div class="border-t-2 border-[#BA9731] pt-5">
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#9A7A1E]">Step 04</span>
+                        <h3 class="font-heading text-lg font-bold text-[#20221F] mt-2 mb-2">Launch &amp; Share</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Once approved, your wedding website is ready to share with your invited guests.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO ARCHIVE -->
+        <section id="more-work" class="bg-[#F8F6F1] py-16 sm:py-20 scroll-mt-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-5 mb-10">
+                    <div class="max-w-2xl">
+                        <span class="text-[10px] sm:text-xs font-bold uppercase eyebrow text-[#9A7A1E]">Selected digital projects</span>
+                        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-[#20221F] mt-4 mb-3">Explore more live builds.</h2>
+                        <p class="text-slate-600 leading-relaxed">Browse our microsite and website samples. Open a project to experience the live build.</p>
+                    </div>
+                    <a href="https://zitrodigital.github.io/liamandmaya/" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-[#8B6D20] hover:underline">View featured wedding demo ↗</a>
+                </div>
+
+                <!-- Filter Bar & Search Input -->
+                <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm mb-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                    <div id="category-filters" class="flex flex-wrap items-center gap-2">
+                        <button type="button" data-category="ALL" class="filter-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-zitro-slate text-white border border-zitro-slate transition-all">All Builds</button>
+                    </div>
+                    <div class="relative w-full md:w-72">
+                        <input type="text" id="microsite-search" placeholder="Search a project..." aria-label="Search microsite projects" class="w-full rounded-xl border border-slate-300 pl-10 pr-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-[#BA9731] focus:ring-2 focus:ring-[#BA9731]/15">
+                        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"></path></svg>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between gap-3 mb-5">
+                    <p id="results-count" class="text-xs sm:text-sm font-medium text-slate-500">Showing live websites</p>
+                    <span class="text-[11px] text-slate-400">Select a card to open the live build</span>
+                </div>
+                <div id="archive-microsites-grid" class="grid grid-cols-1 md:grid-cols-2 gap-7"></div>
+                <div id="empty-state" class="hidden text-center bg-white rounded-3xl p-12 border border-slate-200 shadow-sm">
+                    <h3 class="font-heading text-xl font-bold text-zitro-navy mb-2">No matching projects found</h3>
+                    <p class="text-sm text-slate-500 mb-5">Try another keyword or show all builds.</p>
+                    <button type="button" id="reset-filters-btn" class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover transition-colors">Show All Builds</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="bg-white py-16 sm:py-20">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6">
+                <div class="text-center mb-10">
+                    <span class="text-[10px] sm:text-xs font-bold uppercase eyebrow text-[#9A7A1E]">A few helpful answers</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-bold text-[#20221F] mt-4">Frequently asked questions.</h2>
+                </div>
+                <div class="space-y-3">
+                    <details class="group border border-slate-200 rounded-xl p-5 open:border-[#BA9731]/50">
+                        <summary class="cursor-pointer list-none flex items-center justify-between gap-4 font-semibold text-[#20221F]">What is a wedding microsite?<span class="text-[#9A7A1E] text-xl group-open:rotate-45 transition-transform">+</span></summary>
+                        <p class="text-sm text-slate-600 leading-relaxed mt-4">It is a personalized wedding website that brings your invitation and celebration information together in one shareable link. Depending on your chosen scope, it may include your story, photos, event schedule, venue details, and RSVP.</p>
+                    </details>
+                    <details class="group border border-slate-200 rounded-xl p-5 open:border-[#BA9731]/50">
+                        <summary class="cursor-pointer list-none flex items-center justify-between gap-4 font-semibold text-[#20221F]">Can guests RSVP through the website?<span class="text-[#9A7A1E] text-xl group-open:rotate-45 transition-transform">+</span></summary>
+                        <p class="text-sm text-slate-600 leading-relaxed mt-4">Yes. An RSVP form can be included, and Google Sheets response tracking is available as an integration. We’ll confirm the setup and requirements as part of your project scope.</p>
+                    </details>
+                    <details class="group border border-slate-200 rounded-xl p-5 open:border-[#BA9731]/50">
+                        <summary class="cursor-pointer list-none flex items-center justify-between gap-4 font-semibold text-[#20221F]">Will it work on mobile phones?<span class="text-[#9A7A1E] text-xl group-open:rotate-45 transition-transform">+</span></summary>
+                        <p class="text-sm text-slate-600 leading-relaxed mt-4">The microsites are designed with a mobile-first experience in mind, so guests can open and browse the invitation using a phone, tablet, or desktop browser.</p>
+                    </details>
+                    <details class="group border border-slate-200 rounded-xl p-5 open:border-[#BA9731]/50">
+                        <summary class="cursor-pointer list-none flex items-center justify-between gap-4 font-semibold text-[#20221F]">What do we need to provide?<span class="text-[#9A7A1E] text-xl group-open:rotate-45 transition-transform">+</span></summary>
+                        <p class="text-sm text-slate-600 leading-relaxed mt-4">Usually, we’ll need your names, event date and details, preferred design direction, wording, and the photos or other content you want to feature. A project checklist will be provided once the scope is discussed.</p>
+                    </details>
+                    <details class="group border border-slate-200 rounded-xl p-5 open:border-[#BA9731]/50">
+                        <summary class="cursor-pointer list-none flex items-center justify-between gap-4 font-semibold text-[#20221F]">How much does a wedding microsite cost?<span class="text-[#9A7A1E] text-xl group-open:rotate-45 transition-transform">+</span></summary>
+                        <p class="text-sm text-slate-600 leading-relaxed mt-4">Pricing depends on the design direction, content, features, and integrations you need. Send us your event details and preferred features so we can discuss the right scope and prepare a proposal.</p>
+                    </details>
+                    <details class="group border border-slate-200 rounded-xl p-5 open:border-[#BA9731]/50">
+                        <summary class="cursor-pointer list-none flex items-center justify-between gap-4 font-semibold text-[#20221F]">How early should we inquire?<span class="text-[#9A7A1E] text-xl group-open:rotate-45 transition-transform">+</span></summary>
+                        <p class="text-sm text-slate-600 leading-relaxed mt-4">It’s best to inquire as early as you can, especially if you have a fixed wedding date. We’ll review your timeline, the content you can provide, and the agreed project scope before confirming a schedule.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="relative overflow-hidden bg-[#090D16] text-white py-16 sm:py-20">
+            <div class="absolute -top-32 right-0 w-96 h-96 rounded-full bg-[#BA9731]/10 blur-3xl pointer-events-none"></div>
+            <div class="relative max-w-4xl mx-auto px-4 sm:px-6 text-center">
+                <span class="text-[10px] sm:text-xs font-bold uppercase eyebrow text-[#D8B96C]">Let’s create something meaningful</span>
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold mt-4 mb-5 leading-tight">Make your invitation part of the memory.</h2>
+                <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto mb-8">
+                    Tell us a little about your wedding and the experience you want your guests to have. We’ll help you explore the possibilities and define a microsite that feels personal to you.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-3">
+                    <a href="index.html#contact" class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#BA9731] hover:bg-[#d0ad4c] text-[#090D16] px-7 py-4 text-sm font-bold transition-colors">Start a Wedding Microsite Inquiry <span aria-hidden="true">&rarr;</span></a>
+                    <a href="#featured-demo" class="inline-flex items-center justify-center rounded-xl border border-white/20 hover:bg-white/5 px-7 py-4 text-sm font-semibold text-white transition-colors">View the Live Demo</a>
+                </div>
+                <p class="text-[11px] text-slate-500 mt-6">Zitro Digital Solutions · Crafted with care in the Philippines.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================================================
+         4. SLEEK DARK FOOTER (#060911)
+    ========================================================== -->
+    <footer class="bg-[#060911] text-slate-400 pt-14 pb-10 border-t border-slate-800/80 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pb-8 border-b border-slate-800/80">
+                <a href="index.html#home" class="flex items-center gap-3">
+                    <img src="logo.png" alt="Zitro Digital Solutions Logo" onerror="this.src='https://placehold.co/64x64/090D16/BA9731?text=Z'" class="h-8 w-8 object-contain rounded-lg">
+                    <div class="flex flex-col leading-none">
+                        <span class="font-heading font-extrabold text-base tracking-tight text-[#BA9731]">ZITRO DIGITAL</span>
+                        <span class="text-[9px] font-bold tracking-[0.22em] uppercase text-white mt-0.5">SOLUTIONS</span>
+                    </div>
+                </a>
+
+                <div class="flex flex-wrap items-center gap-6 text-xs sm:text-sm">
+                    <a href="index.html" class="hover:text-white transition-colors">Home</a>
+                    <a href="eventmicrosites.html" class="text-[#BA9731] font-semibold">Wedding Microsites</a>
+                    <a href="product-shoots.html" class="hover:text-white transition-colors">Product Shoots</a>
+                    <a href="review.html" class="hover:text-white transition-colors">Leave a Review</a>
+                    <a href="index.html#contact" class="hover:text-white transition-colors">Start a Project</a>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 Zitro Digital Solutions. All rights reserved.</p>
+                <p>Crafted with care in the Philippines.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         5. JAVASCRIPT: GOOGLE SHEETS SYNC + FILTERING
+    ========================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. REPLACE WITH YOUR DEPLOYED GOOGLE APPS SCRIPT WEB APP URL (/exec)
+            const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwDjdSZcWQsw9dYsLfCVF-zkzVgUin7xaWlpB_0IQHnVyml201VobDK3oHxT1utcsHVQw/exec";
+
+            // Built-in Fallback Data (Matches your 4 live projects if Sheet is offline/unconfigured)
+            const FALLBACK_MICROSITES = [
+                {
+                    Title: "Liam & Maya Interactive Wedding Microsite",
+                    Category: "Interactive Microsite",
+                    LiveUrl: "https://zitrodigital.github.io/liamandmaya/",
+                    PreviewImage: "screenshots/liamandmaya-preview.jpg",
+                    Description: "An editorial interactive wedding microsite featuring an animated envelope opening gate, live countdown, wedding party, schedule, and RSVP.",
+                    Order: 1
+                },
+                {
+                    Title: "Z Creations Invitations & Print",
+                    Category: "Brand & Print Catalog",
+                    LiveUrl: "https://zitrodigital.github.io/zcreations/",
+                    PreviewImage: "screenshots/zcreations-preview.jpg",
+                    Description: "Custom event invitations, occasion stationery, and print-ready layouts built for smooth client orders and visual presentation.",
+                    Order: 2
+                },
+                {
+                    Title: "Miguel & Isabella Interactive Wedding Microsite",
+                    Category: "Interactive Microsite",
+                    LiveUrl: "https://zitrodigital.github.io/weddingsite/",
+                    PreviewImage: "screenshots/weddingsite-preview.jpg",
+                    Description: "What started as a chance coffee-shop conversation during a rainy afternoon in 2019 turned into seven years of shared dreams, Sunday drives, and quiet mornings.",
+                    Order: 3
+                },
+                {
+                    Title: "Lumière Pastries and Cafe",
+                    Category: "Café & Hospitality Web",
+                    LiveUrl: "https://lumierepastriesandcafe.netlify.app",
+                    PreviewImage: "screenshots/lumiere-preview.jpg",
+                    Description: "A warm, inviting café web presence paired with pastry, coffee, and dessert photography and branded mockups.",
+                    Order: 4
+                }
+            ];
+
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const hamburgerIcon = document.getElementById('hamburger-icon');
+            const closeIcon = document.getElementById('close-icon');
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    const isHidden = mobileMenu.classList.contains('hidden');
+                    mobileMenu.classList.toggle('hidden');
+                    if (hamburgerIcon) hamburgerIcon.classList.toggle('hidden', !isHidden);
+                    if (closeIcon) closeIcon.classList.toggle('hidden', isHidden);
+                });
+            }
+
+            // State
+            let allMicrosites = [...FALLBACK_MICROSITES];
+            let activeCategory = "ALL";
+            let searchQuery = "";
+
+            const gridEl = document.getElementById('archive-microsites-grid');
+            const filtersEl = document.getElementById('category-filters');
+            const searchInput = document.getElementById('microsite-search');
+            const resultsCountEl = document.getElementById('results-count');
+            const emptyStateEl = document.getElementById('empty-state');
+            const resetFiltersBtn = document.getElementById('reset-filters-btn');
+
+            function escapeHtml(str) {
+                return String(str || "")
+                    .replace(/&/g, "&amp;")
+                    .replace(/</g, "&lt;")
+                    .replace(/>/g, "&gt;")
+                    .replace(/"/g, "&quot;")
+                    .replace(/'/g, "&#39;");
+            }
+
+            function buildCategoryPills() {
+                if (!filtersEl) return;
+                const categories = Array.from(
+                    new Set(allMicrosites.map(m => String(m.Category || "Interactive Microsite").trim()).filter(Boolean))
+                );
+
+                const buttons = [
+                    { label: "All Builds", value: "ALL" },
+                    ...categories.map(cat => ({ label: cat, value: cat }))
+                ];
+
+                filtersEl.innerHTML = buttons.map(btn => {
+                    const isActive = activeCategory === btn.value;
+                    const cls = isActive
+                        ? "filter-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-zitro-slate text-white border border-zitro-slate transition-all"
+                        : "filter-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 border border-transparent transition-all";
+                    return `<button type="button" data-category="${escapeHtml(btn.value)}" class="${cls}">${escapeHtml(btn.label)}</button>`;
+                }).join('');
+
+                filtersEl.querySelectorAll('.filter-pill').forEach(pill => {
+                    pill.addEventListener('click', () => {
+                        activeCategory = pill.dataset.category || "ALL";
+                        buildCategoryPills();
+                        renderMicrosites();
+                    });
+                });
+            }
+
+            function renderMicrosites() {
+                if (!gridEl) return;
+
+                const q = searchQuery.toLowerCase();
+                const filtered = allMicrosites.filter(item => {
+                    const cat = String(item.Category || "Interactive Microsite").trim();
+                    const matchesCat = activeCategory === "ALL" || cat === activeCategory;
+                    const matchesQuery = !q ||
+                        String(item.Title || "").toLowerCase().includes(q) ||
+                        String(item.Description || "").toLowerCase().includes(q) ||
+                        cat.toLowerCase().includes(q);
+                    return matchesCat && matchesQuery;
+                });
+
+                if (resultsCountEl) {
+                    resultsCountEl.textContent = `Showing ${filtered.length} ${filtered.length === 1 ? 'live website' : 'live websites'}`;
+                }
+
+                if (filtered.length === 0) {
+                    gridEl.innerHTML = "";
+                    if (emptyStateEl) emptyStateEl.classList.remove('hidden');
+                    return;
+                }
+
+                if (emptyStateEl) emptyStateEl.classList.add('hidden');
+
+                gridEl.innerHTML = filtered.map(item => {
+                    const title = escapeHtml(item.Title);
+                    const category = escapeHtml(item.Category || "Interactive Microsite");
+                    const liveUrl = escapeHtml(item.LiveUrl || "index.html#contact");
+                    const cleanHost = String(item.LiveUrl || "").replace(/^https?:\/\//i, '');
+                    const previewImg = escapeHtml(item.PreviewImage || "https://placehold.co/960x600/090D16/BA9731?text=Preview");
+                    const desc = escapeHtml(item.Description || "");
+                    const isExternal = /^https?:\/\//i.test(String(item.LiveUrl || ""));
+                    const targetAttr = isExternal ? 'target="_blank" rel="noopener noreferrer"' : '';
+
+                    return `
+                        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 hover:border-zitro-blue/40 shadow-xs hover:shadow-card-hover transition-all duration-300 flex flex-col justify-between">
+                            <div>
+                                <div class="mb-5 rounded-xl border border-slate-200 overflow-hidden bg-slate-900 shadow-xs">
+                                    <div class="bg-slate-800 px-3 py-2 flex items-center justify-between gap-2 border-b border-slate-700/80">
+                                        <div class="flex items-center gap-1.5">
+                                            <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
+                                            <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                                        </div>
+                                        <span class="text-[10px] text-slate-300 truncate font-mono">${escapeHtml(cleanHost)}</span>
+                                        <a href="${liveUrl}" ${targetAttr} class="text-[10px] font-semibold text-[#BA9731] hover:underline shrink-0">Open &#8599;</a>
+                                    </div>
+                                    <a href="${liveUrl}" ${targetAttr} class="block relative aspect-[16/10] w-full bg-slate-100 overflow-hidden group">
+                                        <img src="${previewImg}" alt="${title}" onerror="this.src='https://placehold.co/960x600/090D16/BA9731?text=${encodeURIComponent(item.Title || 'Preview')}'" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                                        <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-zitro-slate/90 text-white text-xs font-semibold border border-[#BA9731]/50 shadow-sm group-hover:bg-zitro-blue transition-colors">
+                                            Live Preview &#8599;
+                                        </span>
+                                    </a>
+                                </div>
+                                <h3 class="font-heading text-2xl font-bold text-zitro-navy mb-2">${title}</h3>
+                                <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">${desc}</p>
+                            </div>
+                            <div class="pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                                <span class="text-xs font-semibold text-zitro-teal">${category}</span>
+                                <div class="flex items-center gap-4">
+                                    <a href="index.html#contact" class="text-xs font-medium text-slate-500 hover:text-zitro-navy">Request Similar</a>
+                                    <a href="${liveUrl}" ${targetAttr} class="text-xs font-semibold text-zitro-blue hover:underline">Visit Live Site &#8599;</a>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            if (searchInput) {
+                searchInput.addEventListener('input', (e) => {
+                    searchQuery = e.target.value.trim();
+                    renderMicrosites();
+                });
+            }
+
+            if (resetFiltersBtn) {
+                resetFiltersBtn.addEventListener('click', () => {
+                    activeCategory = "ALL";
+                    searchQuery = "";
+                    if (searchInput) searchInput.value = "";
+                    buildCategoryPills();
+                    renderMicrosites();
+                });
+            }
+
+            // Initial render using fallback data
+            buildCategoryPills();
+            renderMicrosites();
+
+            // Fetch full Microsites list from Google Sheets (doGet?type=microsites)
+            async function loadAllMicrositesFromSheet() {
+                if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.includes("PASTE_YOUR")) return;
+
+                try {
+                    const res = await fetch(`${APPS_SCRIPT_URL}?type=microsites`);
+                    const json = await res.json();
+                    if (json.status === "success" && json.data && Array.isArray(json.data.microsites)) {
+                        const validRows = json.data.microsites
+                            .filter(item => item.Title && String(item.Title).trim() !== "")
+                            .sort((a, b) => (Number(a.Order) || 999) - (Number(b.Order) || 999));
+
+                        if (validRows.length > 0) {
+                            allMicrosites = validRows;
+                            buildCategoryPills();
+                            renderMicrosites();
+                        }
+                    }
+                } catch (err) {
+                    // Keep fallback data silently if request fails
+                }
+            }
+
+            loadAllMicrositesFromSheet();
+        });
+    </script>
+</body>
+</html>
