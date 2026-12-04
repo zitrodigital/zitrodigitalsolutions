@@ -54,12 +54,18 @@ body{font-family:Inter,sans-serif;background:#F8F6F1;color:#0F172A}h1,h2,h3,.fon
 <div class="sm:col-span-2"><label class="field-label" for="notes">Additional notes / Tell us about your vision</label><textarea class="field" id="notes" name="notes" rows="4" placeholder="Anything else you’d like us to know?"></textarea></div></div>
 <label class="flex items-start gap-3 mt-6 text-xs text-slate-600"><input type="checkbox" id="consent" required class="mt-0.5 accent-[#BA9731]"><span>I agree that Zitro Digital Solutions may use the information I provide to respond to this project inquiry. Please do not include passwords, payment card details, or other sensitive information.</span></label></section>
 <section class="bg-[#090D16] text-white rounded-2xl p-5 sm:p-8"><p class="text-[10px] font-bold uppercase eyebrow text-[#D8B96C]">04 · What happens next</p><h2 class="font-heading text-2xl font-bold mt-2">A clear process, from inquiry to launch.</h2><div class="grid sm:grid-cols-3 gap-4 mt-6"><div class="border-t border-[#BA9731]/60 pt-3"><strong class="text-sm">01 · We review</strong><p class="text-xs text-slate-400 mt-2">We review your details and may contact you to clarify the project scope.</p></div><div class="border-t border-[#BA9731]/60 pt-3"><strong class="text-sm">02 · You approve</strong><p class="text-xs text-slate-400 mt-2">We send a personalized proposal with scope, price, timeline, and payment instructions.</p></div><div class="border-t border-[#BA9731]/60 pt-3"><strong class="text-sm">03 · We create</strong><p class="text-xs text-slate-400 mt-2">A 50% initial payment confirms the project. The remaining 50% is due before launch.</p></div></div><p class="text-xs text-slate-400 mt-6">No payment is collected through this form. Payment methods are agreed directly after the project proposal is approved.</p></section>
-<div class="text-center"><button type="submit" class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#BA9731] hover:bg-[#d0ad4c] text-[#090D16] px-8 py-4 text-sm font-extrabold shadow-lg transition-colors">Prepare My Project Inquiry <span>→</span></button><p class="text-xs text-slate-500 mt-4">Your inquiry will be sent to Zitro Digital Solutions through our secure project inquiry form. No payment is collected here.</p><p id="form-message" role="status" aria-live="polite" class="text-sm text-[#8B6D20] mt-3"></p></div>
+<div class="rounded-2xl border border-[#BA9731]/30 bg-[#fffaf0] p-5 sm:p-7 text-center">
+<p class="text-sm font-semibold text-slate-800">Almost there — ready to send your inquiry?</p>
+<p class="text-xs text-slate-600 mt-2 mb-5">Review your answers above, then click the button below. Required fields must be completed first.</p>
+<button id="submit-inquiry" type="submit" class="w-full sm:w-auto min-w-[260px] inline-flex items-center justify-center gap-3 rounded-xl bg-[#BA9731] hover:bg-[#d0ad4c] focus:outline-none focus:ring-4 focus:ring-[#BA9731]/30 text-[#090D16] px-8 py-4 text-base font-extrabold shadow-lg transition-colors cursor-pointer">Submit Project Inquiry <span aria-hidden="true">→</span></button>
+<p class="text-xs text-slate-500 mt-4">No payment is collected through this form. Your inquiry details will be sent to Zitro Digital Solutions for review.</p>
+<p id="form-message" role="status" aria-live="polite" class="text-sm font-semibold text-[#8B6D20] mt-3"></p>
+</div>
 </form></div></section></main>
 <footer class="bg-[#060911] text-slate-400 py-8"><div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs"><span>© 2026 Zitro Digital Solutions. All rights reserved.</span><span>Crafted with care in the Philippines.</span><a href="eventmicrosites.html" class="text-[#D8B96C] hover:text-white">Wedding Microsites</a></div></footer>
 <script>
 // SETUP: Paste your deployed Google Apps Script Web App URL here before publishing.
-const GOOGLE_SCRIPT_URL = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbywTVI747oI97yK3ZIHggf_EgSwDvoA7k_cvCBNQl4rkfRuio834i7B7je_ISQ_nKY/exec";
 // EDIT THESE FIXED PACKAGE RATES HERE whenever your prices change.
 const PACKAGE_PRICES = {
   PHP: { Essential: 4500, Signature: 6500, Bespoke: 9500 },
@@ -67,6 +73,23 @@ const PACKAGE_PRICES = {
 };
 const form=document.getElementById('project-form'),cryptoOptions=document.getElementById('crypto-options'),cryptoSelect=document.getElementById('crypto'),otherCryptoWrap=document.getElementById('other-crypto-wrap'),priceReference=document.getElementById('price-reference');
 const selected=name=>document.querySelector(`input[name="${name}"]:checked`)?.value||'';
+function formatLongDate(date){
+  const day=String(date.getDate()).padStart(2,'0');
+  const month=date.toLocaleString('en-US',{month:'long'});
+  return `${day}-${month}-${date.getFullYear()}`;
+}
+function formatLongDateTime(date){
+  let hour=date.getHours();
+  const period=hour>=12?'PM':'AM';
+  hour=hour%12||12;
+  const minutes=String(date.getMinutes()).padStart(2,'0');
+  return `${formatLongDate(date)} ${hour}:${minutes} ${period}`;
+}
+function formatEventDate(value){
+  if(!value)return '';
+  const [year,month,day]=value.split('-').map(Number);
+  return formatLongDate(new Date(year,month-1,day));
+}
 const money=(amount,currency)=>currency==='PHP'?`₱${amount.toLocaleString('en-PH')}`:`$${amount.toLocaleString('en-US')}`;
 function updatePriceDisplay(){
   const currency=selected('currency'),isOtherCrypto=currency==='Crypto'&&cryptoSelect.value==='Other';
@@ -103,9 +126,9 @@ form.addEventListener('submit',async event=>{
   const priceCurrency=currency==='PHP'?'PHP':'USD';
   const quotedPrice=(currency==='Crypto'&&d.get('crypto')==='Other')?'To be discussed':PACKAGE_PRICES[priceCurrency][pkg];
   const payload={
-    source:'Zitro Digital Solutions - Start Your Project',submittedAt:new Date().toISOString(),website:d.get('website')||'',
+    source:'Zitro Digital Solutions - Start Your Project',submittedAt:formatLongDateTime(new Date()),website:d.get('website')||'',
     name:d.get('name'),email:d.get('email'),country:d.get('country'),eventType:d.get('eventType'),
-    eventDate:d.get('eventDate')||'',timeline:d.get('timeline')||'',currency,cryptocurrency:crypto,
+    eventDate:formatEventDate(d.get('eventDate')||''),timeline:d.get('timeline')||'',currency,cryptocurrency:crypto,
     package:pkg,packagePrice:quotedPrice,priceUnit:currency==='Crypto'&&d.get('crypto')!=='Other'?d.get('crypto'):priceCurrency,
     reference:d.get('reference')||'',requirements:d.get('requirements')||'',notes:d.get('notes')||''
   };
@@ -113,7 +136,7 @@ form.addEventListener('submit',async event=>{
     // no-cors is used because Google Apps Script web apps do not expose a normal CORS response to this static page.
     // The request is sent, but the browser cannot read Google's response to verify sheet insertion.
     await fetch(GOOGLE_SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)});
-    message.textContent='Your inquiry has been submitted. Thank you! Zitro Digital Solutions will review your details and contact you by email. If you do not hear from us, please contact us directly.';
+    message.textContent='Your inquiry request has been sent. Thank you! Please allow us time to review it. We will contact you by email.';
     form.reset();updateCurrencyUI();updateCryptoUI();
   }catch(error){
     message.textContent='We could not send your inquiry just now. Please try again or contact Zitro Digital Solutions directly.';
