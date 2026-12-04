@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Start Your Project | Zitro Digital Solutions</title>
+<meta name="description" content="Choose your preferred currency and package, then tell Zitro Digital Solutions about your wedding microsite project.">
+<meta name="theme-color" content="#090D16">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','sans-serif'],heading:['Plus Jakarta Sans','sans-serif']},colors:{zitro:{slate:'#090D16',gold:'#BA9731',cream:'#F8F6F1'}}}}};</script>
+<style>
+body{font-family:Inter,sans-serif;background:#F8F6F1;color:#0F172A}h1,h2,h3,.font-heading{font-family:'Plus Jakarta Sans',sans-serif}.eyebrow{letter-spacing:.2em}
+.choice-card{transition:border-color .2s,background .2s,box-shadow .2s}.choice-card:has(input:checked){border-color:#BA9731;background:#fffaf0;box-shadow:0 0 0 2px rgba(186,151,49,.12)}
+.field{width:100%;border:1px solid #cbd5e1;border-radius:12px;padding:13px 14px;background:white;color:#0f172a;font-size:14px}.field:focus{outline:none;border-color:#BA9731;box-shadow:0 0 0 3px rgba(186,151,49,.14)}
+.field-label{display:block;font-size:12px;font-weight:700;color:#334155;margin-bottom:8px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style></head>
+<body class="antialiased min-h-screen flex flex-col">
+<header class="sticky top-0 z-40 bg-[#090D16]/95 backdrop-blur border-b border-slate-800"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+<a href="index.html#home" class="flex items-center gap-3"><img src="logo.png" alt="Zitro Digital Solutions logo" class="w-10 h-10 object-contain rounded-xl" onerror="this.style.display='none'"><span><strong class="block font-heading text-lg tracking-tight text-[#BA9731]">ZITRO DIGITAL</strong><small class="block text-[10px] tracking-[.22em] text-white mt-1">SOLUTIONS</small></span></a>
+<nav class="hidden md:flex items-center gap-7 text-sm text-slate-300"><a class="hover:text-[#D8B96C]" href="index.html#home">Home</a><a class="hover:text-[#D8B96C]" href="eventmicrosites.html">Wedding Microsites</a><a class="hover:text-[#D8B96C]" href="eventmicrosites.html#packages">Packages</a></nav>
+<a href="eventmicrosites.html" class="text-xs sm:text-sm font-semibold text-[#D8B96C] hover:text-white">Back to Wedding Microsites</a></div></header>
+<main class="flex-1">
+<section class="relative overflow-hidden bg-[#090D16] text-white"><div class="absolute -top-40 -right-20 w-[32rem] h-[32rem] rounded-full bg-[#BA9731]/10 blur-3xl"></div><div class="absolute -bottom-48 -left-20 w-[30rem] h-[30rem] rounded-full bg-blue-500/10 blur-3xl"></div>
+<div class="relative max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-20 text-center"><span class="inline-flex items-center gap-2 rounded-full border border-[#BA9731]/40 bg-white/[.04] px-4 py-2 text-[10px] sm:text-xs font-bold uppercase eyebrow text-[#D8B96C]">Your project starts here</span>
+<h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mt-6">Let’s bring your celebration to life.</h1>
+<p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto mt-6">Choose your preferred currency and package, then tell us a little about your plans. We’ll review your ideas and prepare a project proposal tailored to your needs.</p><p class="text-xs text-slate-400 mt-5">This is a project inquiry, not an instant booking or payment page.</p></div></section>
+<section class="py-12 sm:py-16"><div class="max-w-4xl mx-auto px-4 sm:px-6"><form id="project-form" class="space-y-8">
+<div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><label for="website-field">Leave this field empty</label><input id="website-field" name="website" tabindex="-1" autocomplete="off"></div>
+<section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-8"><div class="flex items-start gap-4 mb-6"><span class="w-9 h-9 shrink-0 rounded-full bg-[#090D16] text-[#D8B96C] flex items-center justify-center font-bold text-sm">01</span><div><p class="text-[10px] font-bold uppercase eyebrow text-[#9A7A1E]">Currency preference</p><h2 class="font-heading text-2xl font-bold mt-1">Choose your preferred currency.</h2><p class="text-sm text-slate-500 mt-2">Select how you would prefer your project quotation to be presented.</p></div></div>
+<div class="grid sm:grid-cols-3 gap-3" role="radiogroup" aria-label="Preferred currency">
+<label class="choice-card border border-slate-200 rounded-xl p-4 cursor-pointer"><input type="radio" name="currency" value="PHP" checked class="accent-[#BA9731]"><span class="block text-2xl mt-3">🇵🇭</span><strong class="block mt-2">PHP</strong><span class="text-xs text-slate-500">Philippine Peso</span></label>
+<label class="choice-card border border-slate-200 rounded-xl p-4 cursor-pointer"><input type="radio" name="currency" value="USD" class="accent-[#BA9731]"><span class="block text-2xl mt-3">🇺🇸</span><strong class="block mt-2">USD</strong><span class="text-xs text-slate-500">US Dollar</span></label>
+<label class="choice-card border border-slate-200 rounded-xl p-4 cursor-pointer"><input type="radio" name="currency" value="Crypto" class="accent-[#BA9731]"><span class="block text-2xl mt-3">₿</span><strong class="block mt-2">Crypto</strong><span class="text-xs text-slate-500">Cryptocurrency payment</span></label></div>
+<div id="crypto-options" class="hidden mt-5 rounded-xl bg-[#F8F6F1] border border-[#E8E3D8] p-4 sm:p-5"><label class="field-label" for="crypto">Which cryptocurrency would you prefer?</label><select id="crypto" name="crypto" class="field"><option value="USDT">USDT (Tether)</option><option value="USDC">USDC (USD Coin)</option><option value="Other">Other cryptocurrency — please specify</option></select><p class="text-xs text-slate-500 mt-3">USDT and USDC quotations use the agreed USD amount as the reference. The exact network and payment instructions will be confirmed directly before payment. Other cryptocurrencies are subject to discussion and a separate quote.</p><div id="other-crypto-wrap" class="hidden mt-4"><label class="field-label" for="other-crypto">Please specify the cryptocurrency</label><input id="other-crypto" name="otherCrypto" class="field" type="text" placeholder="e.g. BTC, ETH"></div></div></section>
+<section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-8"><div class="flex items-start gap-4 mb-6"><span class="w-9 h-9 shrink-0 rounded-full bg-[#090D16] text-[#D8B96C] flex items-center justify-center font-bold text-sm">02</span><div><p class="text-[10px] font-bold uppercase eyebrow text-[#9A7A1E]">Choose a package</p><h2 class="font-heading text-2xl font-bold mt-1">Which experience feels right?</h2><p class="text-sm text-slate-500 mt-2">We’ll confirm the final scope and quotation after reviewing your requirements.</p></div></div>
+<div class="grid md:grid-cols-3 gap-3">
+<label class="choice-card border border-slate-200 rounded-xl p-4 cursor-pointer"><input type="radio" name="package" value="Essential" required class="accent-[#BA9731]"><strong class="block font-heading text-lg mt-3">Essential</strong><span class="block text-xs text-slate-500 mt-1">Beautiful, functional, and focused on the important details.</span><span class="block text-xs font-semibold text-[#8B6D20] mt-4">A thoughtful starting point</span></label>
+<label class="choice-card border border-slate-200 rounded-xl p-4 cursor-pointer relative"><span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-wider bg-[#BA9731]/15 text-[#8B6D20] px-2 py-1 rounded-full">Most popular</span><input type="radio" name="package" value="Signature" class="accent-[#BA9731]"><strong class="block font-heading text-lg mt-3">Signature</strong><span class="block text-xs text-slate-500 mt-1">A more personal, interactive experience shaped around your story.</span><span class="block text-xs font-semibold text-[#8B6D20] mt-4">More ways to make it yours</span></label>
+<label class="choice-card border border-slate-200 rounded-xl p-4 cursor-pointer"><input type="radio" name="package" value="Bespoke" class="accent-[#BA9731]"><strong class="block font-heading text-lg mt-3">Bespoke</strong><span class="block text-xs text-slate-500 mt-1">A highly customized website built around your unique vision.</span><span class="block text-xs font-semibold text-[#8B6D20] mt-4">Made around your vision</span></label></div>
+<p class="text-xs text-slate-500 mt-4">Need something different? Choose the closest package and describe your ideas in the project details below.</p>
+<div id="price-reference" class="mt-5 rounded-xl bg-[#090D16] text-white p-4 sm:p-5"><p id="price-heading" class="text-[10px] font-bold uppercase tracking-[.18em] text-[#D8B96C]">Package rates · PHP</p><div class="grid grid-cols-3 gap-2 mt-3 text-center"><div><strong id="price-essential" class="block text-lg sm:text-xl">₱4,500</strong><span class="text-[10px] text-slate-400">Essential</span></div><div><strong id="price-signature" class="block text-lg sm:text-xl">₱6,500</strong><span class="text-[10px] text-slate-400">Signature</span></div><div><strong id="price-bespoke" class="block text-lg sm:text-xl">₱9,500</strong><span class="text-[10px] text-slate-400">Bespoke</span></div></div><p id="price-note" class="text-[11px] text-slate-400 mt-4">Founding Couples rates may be available for the first three confirmed bookings. Final scope and quotation will be confirmed after reviewing your inquiry.</p></div></section>
+<section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-8"><div class="flex items-start gap-4 mb-6"><span class="w-9 h-9 shrink-0 rounded-full bg-[#090D16] text-[#D8B96C] flex items-center justify-center font-bold text-sm">03</span><div><p class="text-[10px] font-bold uppercase eyebrow text-[#9A7A1E]">Your project details</p><h2 class="font-heading text-2xl font-bold mt-1">Tell us about your celebration.</h2><p class="text-sm text-slate-500 mt-2">A few details will help us understand your project and prepare an accurate estimate.</p></div></div>
+<div class="grid sm:grid-cols-2 gap-5">
+<div><label class="field-label" for="name">Full name *</label><input class="field" id="name" name="name" required autocomplete="name" placeholder="Your name"></div>
+<div><label class="field-label" for="email">Email address *</label><input class="field" id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+<div><label class="field-label" for="country">Country *</label><input class="field" id="country" name="country" required autocomplete="country-name" placeholder="Your country"></div>
+<div><label class="field-label" for="event-type">Event type *</label><select class="field" id="event-type" name="eventType" required><option value="">Select event type</option><option>Wedding</option><option>Engagement</option><option>Birthday</option><option>Anniversary</option><option>Other celebration</option></select></div>
+<div><label class="field-label" for="event-date">Event date</label><input class="field" id="event-date" name="eventDate" type="date"></div>
+<div><label class="field-label" for="timeline">When would you like the website ready?</label><input class="field" id="timeline" name="timeline" type="text" placeholder="e.g. 2 weeks before the event"></div>
+<div class="sm:col-span-2"><label class="field-label" for="reference">Reference website or inspiration link (optional)</label><input class="field" id="reference" name="reference" type="url" placeholder="https://"></div>
+<div class="sm:col-span-2"><label class="field-label" for="requirements">What would you like included?</label><textarea class="field" id="requirements" name="requirements" rows="4" placeholder="Tell us about the features, sections, design style, RSVP needs, or special interactions you have in mind."></textarea></div>
+<div class="sm:col-span-2"><label class="field-label" for="notes">Additional notes / Tell us about your vision</label><textarea class="field" id="notes" name="notes" rows="4" placeholder="Anything else you’d like us to know?"></textarea></div></div>
+<label class="flex items-start gap-3 mt-6 text-xs text-slate-600"><input type="checkbox" id="consent" required class="mt-0.5 accent-[#BA9731]"><span>I agree that Zitro Digital Solutions may use the information I provide to respond to this project inquiry. Please do not include passwords, payment card details, or other sensitive information.</span></label></section>
+<section class="bg-[#090D16] text-white rounded-2xl p-5 sm:p-8"><p class="text-[10px] font-bold uppercase eyebrow text-[#D8B96C]">04 · What happens next</p><h2 class="font-heading text-2xl font-bold mt-2">A clear process, from inquiry to launch.</h2><div class="grid sm:grid-cols-3 gap-4 mt-6"><div class="border-t border-[#BA9731]/60 pt-3"><strong class="text-sm">01 · We review</strong><p class="text-xs text-slate-400 mt-2">We review your details and may contact you to clarify the project scope.</p></div><div class="border-t border-[#BA9731]/60 pt-3"><strong class="text-sm">02 · You approve</strong><p class="text-xs text-slate-400 mt-2">We send a personalized proposal with scope, price, timeline, and payment instructions.</p></div><div class="border-t border-[#BA9731]/60 pt-3"><strong class="text-sm">03 · We create</strong><p class="text-xs text-slate-400 mt-2">A 50% initial payment confirms the project. The remaining 50% is due before launch.</p></div></div><p class="text-xs text-slate-400 mt-6">No payment is collected through this form. Payment methods are agreed directly after the project proposal is approved.</p></section>
+<div class="text-center"><button type="submit" class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#BA9731] hover:bg-[#d0ad4c] text-[#090D16] px-8 py-4 text-sm font-extrabold shadow-lg transition-colors">Prepare My Project Inquiry <span>→</span></button><p class="text-xs text-slate-500 mt-4">Your inquiry will be sent to Zitro Digital Solutions through our secure project inquiry form. No payment is collected here.</p><p id="form-message" role="status" aria-live="polite" class="text-sm text-[#8B6D20] mt-3"></p></div>
+</form></div></section></main>
+<footer class="bg-[#060911] text-slate-400 py-8"><div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs"><span>© 2026 Zitro Digital Solutions. All rights reserved.</span><span>Crafted with care in the Philippines.</span><a href="eventmicrosites.html" class="text-[#D8B96C] hover:text-white">Wedding Microsites</a></div></footer>
+<script>
+// SETUP: Paste your deployed Google Apps Script Web App URL here before publishing.
+const GOOGLE_SCRIPT_URL = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+// EDIT THESE FIXED PACKAGE RATES HERE whenever your prices change.
+const PACKAGE_PRICES = {
+  PHP: { Essential: 4500, Signature: 6500, Bespoke: 9500 },
+  USD: { Essential: 79, Signature: 119, Bespoke: 179 }
+};
+const form=document.getElementById('project-form'),cryptoOptions=document.getElementById('crypto-options'),cryptoSelect=document.getElementById('crypto'),otherCryptoWrap=document.getElementById('other-crypto-wrap'),priceReference=document.getElementById('price-reference');
+const selected=name=>document.querySelector(`input[name="${name}"]:checked`)?.value||'';
+const money=(amount,currency)=>currency==='PHP'?`₱${amount.toLocaleString('en-PH')}`:`$${amount.toLocaleString('en-US')}`;
+function updatePriceDisplay(){
+  const currency=selected('currency'),isOtherCrypto=currency==='Crypto'&&cryptoSelect.value==='Other';
+  priceReference.classList.toggle('hidden',isOtherCrypto);
+  if(isOtherCrypto)return;
+  const rateCurrency=currency==='PHP'?'PHP':'USD';
+  const symbolCurrency=currency==='Crypto'?'USD':rateCurrency;
+  document.getElementById('price-heading').textContent=currency==='Crypto'?`Package rates · ${cryptoSelect.value}`:`Package rates · ${currency}`;
+  ['Essential','Signature','Bespoke'].forEach(pkg=>{
+    const amount=PACKAGE_PRICES[rateCurrency][pkg];
+    const display=currency==='Crypto'?`${amount} ${cryptoSelect.value}`:money(amount,symbolCurrency);
+    document.getElementById(`price-${pkg.toLowerCase()}`).textContent=display;
+  });
+  document.getElementById('price-note').textContent=currency==='PHP'
+    ?'Founding Couples rates may be available for the first three confirmed bookings. Final scope and quotation will be confirmed after reviewing your inquiry.'
+    :currency==='USD'
+      ?'Fixed USD reference prices. Final scope and quotation will be confirmed after reviewing your inquiry.'
+      :'USDT/USDC are quoted at the same nominal amount as the USD reference price (1 USD reference = 1 USDT/USDC). The peg is not guaranteed; exact amount, network, wallet compatibility, and network fees will be confirmed before payment.';
+}
+function updateCurrencyUI(){const c=selected('currency');cryptoOptions.classList.toggle('hidden',c!=='Crypto');if(c!=='Crypto'){cryptoSelect.value='USDT';document.getElementById('other-crypto').value='';otherCryptoWrap.classList.add('hidden');}updatePriceDisplay();}
+function updateCryptoUI(){otherCryptoWrap.classList.toggle('hidden',cryptoSelect.value!=='Other');updatePriceDisplay();}
+document.querySelectorAll('input[name="currency"]').forEach(el=>el.addEventListener('change',updateCurrencyUI));cryptoSelect.addEventListener('change',updateCryptoUI);
+const requestedPackage=new URLSearchParams(location.search).get('package');if(requestedPackage){const match=[...document.querySelectorAll('input[name="package"]')].find(el=>el.value.toLowerCase()===requestedPackage.toLowerCase());if(match)match.checked=true;}updateCurrencyUI();updateCryptoUI();
+form.addEventListener('submit',async event=>{
+  event.preventDefault();
+  if(!form.reportValidity())return;
+  const message=document.getElementById('form-message');
+  if(GOOGLE_SCRIPT_URL==='PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE'){
+    message.textContent='The inquiry form is not connected yet. Add your deployed Google Apps Script Web App URL before publishing.';return;
+  }
+  const button=form.querySelector('button[type="submit"]');button.disabled=true;button.classList.add('opacity-60','cursor-not-allowed');message.textContent='Sending your project inquiry…';
+  const d=new FormData(form),currency=selected('currency'),pkg=selected('package');
+  const crypto=currency==='Crypto'?(d.get('crypto')==='Other'?`Other: ${d.get('otherCrypto')||'To be discussed'}`:d.get('crypto')):'Not applicable';
+  const priceCurrency=currency==='PHP'?'PHP':'USD';
+  const quotedPrice=(currency==='Crypto'&&d.get('crypto')==='Other')?'To be discussed':PACKAGE_PRICES[priceCurrency][pkg];
+  const payload={
+    source:'Zitro Digital Solutions - Start Your Project',submittedAt:new Date().toISOString(),website:d.get('website')||'',
+    name:d.get('name'),email:d.get('email'),country:d.get('country'),eventType:d.get('eventType'),
+    eventDate:d.get('eventDate')||'',timeline:d.get('timeline')||'',currency,cryptocurrency:crypto,
+    package:pkg,packagePrice:quotedPrice,priceUnit:currency==='Crypto'&&d.get('crypto')!=='Other'?d.get('crypto'):priceCurrency,
+    reference:d.get('reference')||'',requirements:d.get('requirements')||'',notes:d.get('notes')||''
+  };
+  try{
+    // no-cors is used because Google Apps Script web apps do not expose a normal CORS response to this static page.
+    // The request is sent, but the browser cannot read Google's response to verify sheet insertion.
+    await fetch(GOOGLE_SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)});
+    message.textContent='Your inquiry has been submitted. Thank you! Zitro Digital Solutions will review your details and contact you by email. If you do not hear from us, please contact us directly.';
+    form.reset();updateCurrencyUI();updateCryptoUI();
+  }catch(error){
+    message.textContent='We could not send your inquiry just now. Please try again or contact Zitro Digital Solutions directly.';
+  }finally{button.disabled=false;button.classList.remove('opacity-60','cursor-not-allowed');}
+});
+</script></body></html>
