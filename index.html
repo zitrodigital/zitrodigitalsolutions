@@ -1,3 +1,5 @@
+<!-- VERSION: v3 | Updated: 2026-12-21 -->
+
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
@@ -80,10 +82,10 @@
     ========================================================== -->
     <header id="navbar" class="sticky top-0 z-50 w-full bg-zitro-slate/95 backdrop-blur-md border-b border-slate-800/80 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
+            <div class="flex items-center justify-between gap-6 lg:gap-10 h-20">
                 
                 <!-- Brand Logo (Gold "Z" PNG on the left of ZITRO DIGITAL) -->
-                <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+                <a href="#home" class="flex items-center gap-3 shrink-0 group focus:outline-none">
                     <img src="logo.png" alt="Zitro Digital Solutions Logo" onerror="this.src='https://placehold.co/80x80/090D16/BA9731?text=Z'" class="h-10 w-10 object-contain rounded-xl group-hover:scale-105 transition-transform">
                     <div class="flex flex-col leading-none">
                         <span class="font-heading font-extrabold text-lg sm:text-xl tracking-tight text-[#BA9731] flex items-center">
@@ -93,26 +95,14 @@
                     </div>
                 </a>
 
-                <!-- Desktop Navigation Links -->
-                <nav class="hidden md:flex items-center space-x-8">
-                    <a href="#home" class="nav-link text-sm font-medium text-[#BA9731] transition-colors">Home</a>
-                    <a href="#application-systems" class="nav-link text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Applications &amp; Systems</a>
-                    <a href="eventmicrosites.html" class="nav-link text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Event Microsites</a>
-                    <a href="#services" class="nav-link text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Services</a>
-                    <a href="#portfolio" class="nav-link text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Portfolio</a>
-                    <a href="#founder-bio" class="nav-link text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Founder</a>
-                    <a href="#why-work-with-us" class="nav-link text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Why Work With Us</a>
+                <!-- Desktop Navigation Links (Equally spread across remaining width) -->
+                <nav class="hidden md:flex flex-1 items-center justify-evenly lg:justify-between lg:max-w-3xl lg:ml-auto">
+                    <a href="#home" class="nav-link text-sm font-medium text-[#BA9731] whitespace-nowrap transition-colors">Home</a>
+                    <a href="#application-systems" class="nav-link text-sm font-medium text-white hover:text-[#BA9731] whitespace-nowrap transition-colors">Applications &amp; Systems</a>
+                    <a href="#services" class="nav-link text-sm font-medium text-white hover:text-[#BA9731] whitespace-nowrap transition-colors">Services</a>
+                    <a href="#portfolio" class="nav-link text-sm font-medium text-white hover:text-[#BA9731] whitespace-nowrap transition-colors">Portfolio</a>
+                    <a href="#why-work-with-us" class="nav-link text-sm font-medium text-white hover:text-[#BA9731] whitespace-nowrap transition-colors">Why Work With Us</a>
                 </nav>
-
-                <!-- Desktop CTA Button -->
-                <div class="hidden md:flex items-center">
-                    <a href="eventmicrosites.html#packages" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm hover:shadow-md transition-all duration-200">
-                        Start Your Interactive Event Project
-                        <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                        </svg>
-                    </a>
-                </div>
 
                 <!-- Mobile Hamburger Button -->
                 <div class="md:hidden flex items-center">
@@ -132,19 +122,9 @@
         <div id="mobile-menu" class="hidden md:hidden bg-zitro-slate border-b border-slate-800/80 px-4 pt-2 pb-6 space-y-2 shadow-lg">
             <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-[#BA9731] bg-slate-800/60">Home</a>
             <a href="#application-systems" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Applications &amp; Systems</a>
-            <a href="eventmicrosites.html" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Event Microsites</a>
             <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Services</a>
             <a href="#portfolio" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Portfolio</a>
-            <a href="#founder-bio" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Founder</a>
             <a href="#why-work-with-us" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Why Work With Us</a>
-            <div class="pt-2">
-                <a href="eventmicrosites.html#packages" class="mobile-nav-link w-full flex items-center justify-center px-5 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-sm">
-                    Start Your Interactive Event Project
-                    <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                    </svg>
-                </a>
-            </div>
         </div>
     </header>
 
@@ -232,77 +212,113 @@
         <div class="absolute -bottom-32 -left-20 h-96 w-96 rounded-full bg-[#BA9731]/10 blur-3xl pointer-events-none"></div>
 
         <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mb-12">
-                <span class="inline-flex items-center gap-2 rounded-full border border-[#BA9731]/40 bg-white/5 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#D7B75B]">
-                    Featured Capability · Built by Zitro Digital
-                </span>
-                <h2 class="font-heading mt-5 text-3xl sm:text-4xl lg:text-[2.8rem] font-extrabold leading-tight tracking-tight">
-                    Application &amp; Business Systems Development
-                </h2>
-                <p class="mt-5 max-w-3xl text-base sm:text-lg leading-relaxed text-slate-300">
-                    We build more than websites. We create practical, mobile-ready applications that help businesses organize daily operations, manage information, and deliver better experiences to the people they serve.
-                </p>
+            <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12">
+                <div class="max-w-3xl">
+                    <span class="inline-flex items-center gap-2 rounded-full border border-[#BA9731]/40 bg-white/5 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#D7B75B]">
+                        Featured Capability · Built by Zitro Digital
+                    </span>
+                    <h2 class="font-heading mt-5 text-3xl sm:text-4xl lg:text-[2.8rem] font-extrabold leading-tight tracking-tight">
+                        Application &amp; Business Systems Development
+                    </h2>
+                    <p class="mt-4 max-w-3xl text-base sm:text-lg leading-relaxed text-slate-300">
+                        We build more than websites. We create practical, mobile-ready applications that help businesses cut no-shows, speed up check-ins, and turn inquiries into booked appointments.
+                    </p>
+                </div>
+
+                <div class="shrink-0">
+                    <a href="inquiry_app.html?src=featured_capability" class="inline-flex items-center justify-center gap-2 rounded-xl bg-zitro-blue px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-blue-600/25 hover:bg-zitro-blueHover transition-colors">
+                        <span>Request App Inquiry &amp; Quote</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                <article class="rounded-2xl border border-white/10 bg-white/[0.06] p-6 sm:p-7 shadow-xl">
-                    <div class="flex items-center justify-between mb-6">
-                        <div class="h-14 w-14 rounded-2xl bg-blue-400/10 border border-blue-300/20 text-blue-200 flex items-center justify-center">
-                            <svg class="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 5.5A2.5 2.5 0 016.5 3H17a3 3 0 013 3v12a3 3 0 01-3 3H6.5A2.5 2.5 0 014 18.5v-13zM8 7h8M8 11h8M8 15h5"/></svg>
+                <article class="flex flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.06] p-6 sm:p-7 shadow-xl">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="h-14 w-14 rounded-2xl bg-blue-400/10 border border-blue-300/20 text-blue-200 flex items-center justify-center">
+                                <svg class="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 5.5A2.5 2.5 0 016.5 3H17a3 3 0 013 3v12a3 3 0 01-3 3H6.5A2.5 2.5 0 014 18.5v-13zM8 7h8M8 11h8M8 15h5"/></svg>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400">01 / Healthcare</span>
                         </div>
-                        <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400">01 / Healthcare</span>
+                        <p class="text-xs font-bold uppercase tracking-wider text-[#D7B75B]">Management System</p>
+                        <h3 class="font-heading text-xl sm:text-2xl font-bold mt-2">Dental Clinic Management System</h3>
+                        <p class="mt-3 text-sm leading-relaxed text-slate-300">A clinic-focused application with online appointments, patient access, QR appointment check-in, service and branch management, and an administrative dashboard.</p>
+                        <div class="mt-6 flex flex-wrap gap-2">
+                            <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Online Booking</span>
+                            <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Patient Portal</span>
+                            <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">QR Check-in</span>
+                        </div>
                     </div>
-                    <p class="text-xs font-bold uppercase tracking-wider text-[#D7B75B]">Management System</p>
-                    <h3 class="font-heading text-xl sm:text-2xl font-bold mt-2">Dental Clinic Management System</h3>
-                    <p class="mt-3 text-sm leading-relaxed text-slate-300">A clinic-focused application with online appointments, patient access, QR appointment check-in, service and branch management, and an administrative dashboard.</p>
-                    <div class="mt-6 flex flex-wrap gap-2">
-                        <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Online Booking</span>
-                        <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Patient Portal</span>
-                        <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">QR Check-in</span>
+                    <div class="mt-7 flex flex-wrap items-center gap-4">
+                        <a href="https://zitrodigital.github.io/dentalclinic/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#D7B75B] hover:text-white transition-colors">Explore Live Demo <span aria-hidden="true">↗</span></a>
+                        <a href="inquiry_app.html?app=dental&src=featured_dental" class="inline-flex items-center gap-1.5 rounded-lg border border-white/15 bg-white/5 px-3.5 py-2 text-xs font-bold text-white hover:border-[#D7B75B] hover:text-[#D7B75B] transition-colors">Inquire About Dental App →</a>
                     </div>
-                    <a href="https://zitrodigital.github.io/dentalclinic/" target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#D7B75B] hover:text-white transition-colors">Explore Live Application <span aria-hidden="true">↗</span></a>
                 </article>
 
-                <article class="rounded-2xl border border-[#BA9731]/30 bg-gradient-to-b from-[#BA9731]/10 to-white/[0.04] p-6 sm:p-7 shadow-xl">
-                    <div class="flex items-center justify-between mb-6">
-                        <div class="h-14 w-14 rounded-2xl bg-[#BA9731]/15 border border-[#BA9731]/25 text-[#E6CB7A] flex items-center justify-center">
-                            <svg class="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3v2m0 14v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M3 12h2m14 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42M12 8a4 4 0 100 8 4 4 0 000-8z"/></svg>
+                <article class="flex flex-col justify-between rounded-2xl border border-[#BA9731]/35 bg-gradient-to-b from-[#BA9731]/15 to-white/[0.04] p-6 sm:p-7 shadow-xl">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="h-14 w-14 rounded-2xl bg-[#BA9731]/15 border border-[#BA9731]/25 text-[#E6CB7A] flex items-center justify-center">
+                                <svg class="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3v2m0 14v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M3 12h2m14 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42M12 8a4 4 0 100 8 4 4 0 000-8z"/></svg>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-emerald-300">02 / Live Demo Ready</span>
                         </div>
-                        <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400">02 / Beauty &amp; Wellness</span>
+                        <p class="text-xs font-bold uppercase tracking-wider text-[#D7B75B]">Management System</p>
+                        <h3 class="font-heading text-xl sm:text-2xl font-bold mt-2">Beauty Salon Management System</h3>
+                        <p class="mt-3 text-sm leading-relaxed text-slate-300">A purpose-built digital management solution with appointment scheduling, QR check-in, multi-branch support, and streamlined daily salon operations.</p>
+                        <div class="mt-6 flex flex-wrap gap-2">
+                            <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Salon Operations</span>
+                            <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">QR Check-in</span>
+                            <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Web Application</span>
+                        </div>
                     </div>
-                    <p class="text-xs font-bold uppercase tracking-wider text-[#D7B75B]">Management System</p>
-                    <h3 class="font-heading text-xl sm:text-2xl font-bold mt-2">Beauty Salon Management System</h3>
-                    <p class="mt-3 text-sm leading-relaxed text-slate-300">A purpose-built digital management solution designed to support the day-to-day operations of a beauty salon.</p>
-                    <div class="mt-6 flex flex-wrap gap-2">
-                        <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Salon Operations</span>
-                        <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Custom Workflow</span>
-                        <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Web Application</span>
+                    <div class="mt-7 flex flex-wrap items-center gap-4">
+                        <a href="https://zitrodigital.github.io/beautysalon/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#D7B75B] hover:text-white transition-colors">Explore Live Demo <span aria-hidden="true">↗</span></a>
+                        <a href="inquiry_app.html?app=salon&src=featured_salon" class="inline-flex items-center gap-1.5 rounded-lg border border-[#D7B75B]/50 bg-[#BA9731]/20 px-3.5 py-2 text-xs font-bold text-[#F3DE9A] hover:bg-[#BA9731] hover:text-zitro-slate transition-colors">Inquire About Salon App →</a>
                     </div>
-                    <span class="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#D7B75B]">Recently Completed <span aria-hidden="true">✦</span></span>
                 </article>
 
-                <article class="rounded-2xl border border-white/10 bg-white/[0.06] p-6 sm:p-7 shadow-xl">
-                    <div class="flex items-center justify-between mb-6">
-                        <div class="h-14 w-14 rounded-2xl bg-teal-400/10 border border-teal-300/20 text-teal-200 flex items-center justify-center">
-                            <svg class="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3l7 3v5c0 4.5-2.8 7.8-7 10-4.2-2.2-7-5.5-7-10V6l7-3zM9 12l2 2 4-4"/></svg>
+                <article class="flex flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.06] p-6 sm:p-7 shadow-xl">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="h-14 w-14 rounded-2xl bg-teal-400/10 border border-teal-300/20 text-teal-200 flex items-center justify-center">
+                                <svg class="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3l7 3v5c0 4.5-2.8 7.8-7 10-4.2-2.2-7-5.5-7-10V6l7-3zM9 12l2 2 4-4"/></svg>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400">03 / Personal Wellness</span>
                         </div>
-                        <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400">03 / Personal Wellness</span>
+                        <p class="text-xs font-bold uppercase tracking-wider text-[#D7B75B]">Guided Companion App</p>
+                        <h3 class="font-heading text-xl sm:text-2xl font-bold mt-2">Calmigo</h3>
+                        <p class="mt-3 text-sm leading-relaxed text-slate-300">A guided emotional wellness companion featuring reflective journaling, mood tracking, and personal data tools designed to support a more mindful daily practice.</p>
+                        <div class="mt-6 flex flex-wrap gap-2">
+                            <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Guided Journaling</span>
+                            <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Mood Tracking</span>
+                            <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Personal Data</span>
+                        </div>
                     </div>
-                    <p class="text-xs font-bold uppercase tracking-wider text-[#D7B75B]">Guided Companion App</p>
-                    <h3 class="font-heading text-xl sm:text-2xl font-bold mt-2">Calmigo</h3>
-                    <p class="mt-3 text-sm leading-relaxed text-slate-300">A guided emotional wellness companion featuring reflective journaling, mood tracking, and personal data tools designed to support a more mindful daily practice.</p>
-                    <div class="mt-6 flex flex-wrap gap-2">
-                        <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Guided Journaling</span>
-                        <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Mood Tracking</span>
-                        <span class="rounded-lg bg-white/10 px-2.5 py-1 text-[11px] text-slate-200">Personal Data</span>
+                    <div class="mt-7 flex flex-wrap items-center gap-4">
+                        <a href="inquiry_app.html?src=featured_calm" class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#D7B75B] hover:text-white transition-colors">Request Custom Build →</a>
                     </div>
-                    <span class="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#D7B75B]">Application Showcase <span aria-hidden="true">✦</span></span>
                 </article>
             </div>
 
-            <div class="mt-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5 border-t border-white/10 pt-7">
-                <p class="max-w-2xl text-sm leading-relaxed text-slate-400">From concept and interface design to data workflows and deployment, each solution is shaped around the actual needs of its intended users.</p>
-                <a href="#portfolio" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-[#BA9731] px-6 py-3.5 text-sm font-bold text-zitro-slate hover:bg-[#D7B75B] transition-colors">See Our Digital Projects <span aria-hidden="true">→</span></a>
+            <!-- Conversion Strip Inside Featured Capability -->
+            <div class="mt-10 rounded-2xl border border-[#BA9731]/30 bg-white/[0.05] p-6 sm:p-7 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+                <div class="space-y-1.5 max-w-2xl">
+                    <p class="text-xs font-bold uppercase tracking-widest text-[#D7B75B]">Ready to Launch for Your Clinic or Salon?</p>
+                    <h3 class="font-heading text-xl sm:text-2xl font-bold text-white">Want custom branding, QR check-in, or GCash deposit proof in your app?</h3>
+                    <p class="text-sm text-slate-300">Send your branch count, target launch, and preferred demo—we will prepare a tailored scope and quote.</p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3 shrink-0">
+                    <a href="inquiry_app.html?src=featured_cta" class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#BA9731] px-6 py-3.5 text-sm font-bold text-zitro-slate hover:bg-[#D7B75B] transition-colors">
+                        <span>Inquire Now &amp; Get Quote</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+                    <a href="#portfolio" class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3.5 text-sm font-semibold text-white hover:border-[#D7B75B] transition-colors">
+                        See All Projects
+                    </a>
+                </div>
             </div>
         </div>
     </section>
@@ -407,11 +423,11 @@
                     </article>
                     <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-soft">
                         <div class="min-h-[190px] bg-gradient-to-br from-rose-950 via-slate-800 to-amber-950 p-6 text-white flex flex-col justify-between">
-                            <div class="flex items-center justify-between"><span class="text-[10px] font-bold uppercase tracking-[0.2em] text-rose-200">Beauty &amp; Wellness</span><span class="rounded-full border border-[#D7B75B]/40 bg-[#D7B75B]/10 px-2.5 py-1 text-[10px] text-[#EAD58D]">New Project</span></div>
+                            <div class="flex items-center justify-between"><span class="text-[10px] font-bold uppercase tracking-[0.2em] text-rose-200">Beauty &amp; Wellness</span><span class="rounded-full border border-emerald-300/30 bg-emerald-300/10 px-2.5 py-1 text-[10px] text-emerald-200">Live Demo</span></div>
                             <div><div class="text-3xl mb-2">✧</div><p class="font-heading text-2xl font-extrabold">Beauty Salon</p><p class="text-sm text-slate-300">Management System</p></div>
-                            <div class="flex gap-2 text-[10px] text-slate-300"><span>Business Workflow</span><span>·</span><span>Custom System</span></div>
+                            <div class="flex gap-2 text-[10px] text-slate-300"><span>Appointments</span><span>·</span><span>QR Check-in</span><span>·</span><span>Custom System</span></div>
                         </div>
-                        <div class="p-6"><p class="text-sm leading-relaxed text-slate-600">A newly completed management application designed to bring a salon’s day-to-day operations into a more organized digital workflow.</p><span class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#9A7A1E]">Recently Completed · Showcase Preview Coming Soon</span></div>
+                        <div class="p-6"><p class="text-sm leading-relaxed text-slate-600">A mobile-ready management application designed to bring a salon’s day-to-day operations, bookings, and check-ins into an organized digital workflow.</p><a href="https://zitrodigital.github.io/beautysalon/" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-zitro-blue hover:underline">View Live Application ↗</a></div>
                     </article>
                     <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-soft">
                         <div class="min-h-[190px] bg-gradient-to-br from-teal-950 via-slate-800 to-emerald-950 p-6 text-white flex flex-col justify-between">
@@ -838,7 +854,7 @@
                         Thoughtful Solutions. Practical Execution. Personal Attention.
                     </h2>
                     <p class="text-slate-600 text-base leading-relaxed">
-                        Work directly with the person shaping your project—from understanding the workflow and developing the application to designing the website or creating the visuals that bring your brand to life. We keep communication clear, scope practical, and the solution focused on its intended users.
+                        Work directly with the person shaping your project—from understanding the workflow and developing the application to designing and creating the visuals that bring your brand to life. We keep communication clear, scope practical, and the solution focused on its intended users.
                     </p>
                 </div>
 
