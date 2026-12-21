@@ -1,0 +1,650 @@
+<!-- VERSION: v2 | Updated: 2026-12-21 -->
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Inquiry &amp; Demo Request | Zitro Digital Solutions</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        zitro: {
+                            white: '#FFFFFF',
+                            offwhite: '#F8FAFC',
+                            navy: '#0F172A',
+                            slate: '#090D16',
+                            gold: '#BA9731',
+                            blue: '#2563EB',
+                            blueHover: '#1D4ED8',
+                            teal: '#0D9488',
+                            tealLight: '#CCFBF1',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(15, 23, 42, 0.06)',
+                        'card-hover': '0 20px 40px -12px rgba(37, 99, 235, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #0F172A;
+            background-color: #F8FAFC;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Plus Jakarta Sans', 'sans-serif';
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-zitro-blue selection:text-white flex flex-col min-h-screen">
+
+    <!-- =========================================================
+         1. NAVIGATION BAR (Sticky Top)
+    ========================================================== -->
+    <header id="navbar" class="sticky top-0 z-50 w-full bg-zitro-slate/95 backdrop-blur-md border-b border-slate-800/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+
+                <!-- Brand Logo -->
+                <a href="index.html#home" class="flex items-center gap-3 group focus:outline-none">
+                    <img src="logo.png" alt="Zitro Digital Solutions Logo" onerror="this.src='https://placehold.co/80x80/090D16/BA9731?text=Z'" class="h-10 w-10 object-contain rounded-xl group-hover:scale-105 transition-transform">
+                    <div class="flex flex-col leading-none">
+                        <span class="font-heading font-extrabold text-lg sm:text-xl tracking-tight text-[#BA9731] flex items-center">
+                            ZITRO DIGITAL
+                        </span>
+                        <span class="text-[10px] font-bold tracking-[0.22em] uppercase text-white mt-0.5">SOLUTIONS</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="index.html#home" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Home</a>
+                    <a href="index.html#services" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Services</a>
+                    <a href="index.html#portfolio" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Portfolio</a>
+                    <a href="microsites.html" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Microsites</a>
+                    <a href="product-shoots.html" class="text-sm font-medium text-white hover:text-[#BA9731] transition-colors">Product Shoots</a>
+                </nav>
+
+                <!-- Desktop CTA Button -->
+                <div class="hidden md:flex items-center">
+                    <a href="review.html" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold text-[#BA9731] bg-white/5 hover:bg-white/10 border border-[#BA9731]/40 transition-all duration-200">
+                        Leave a Review &#8599;
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="p-2.5 rounded-xl text-white hover:text-[#BA9731] hover:bg-slate-800/80 focus:outline-none transition-colors">
+                        <svg id="hamburger-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                        <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-zitro-slate border-b border-slate-800/80 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="index.html#home" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Home</a>
+            <a href="index.html#services" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Services</a>
+            <a href="index.html#portfolio" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Portfolio</a>
+            <a href="microsites.html" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Microsites</a>
+            <a href="product-shoots.html" class="block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-slate-800/60 hover:text-[#BA9731]">Product Shoots</a>
+            <div class="pt-2">
+                <a href="review.html" class="w-full flex items-center justify-center px-5 py-3.5 rounded-xl text-base font-semibold text-[#BA9731] bg-white/5 border border-[#BA9731]/40">
+                    Leave a Review &#8599;
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================
+         2. HERO HEADER
+    ========================================================== -->
+    <section class="relative bg-zitro-slate text-white py-14 lg:py-20 border-b border-slate-800 overflow-hidden">
+        <div class="absolute -top-24 right-0 w-96 h-96 bg-[#BA9731]/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 left-0 w-96 h-96 bg-zitro-teal/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <a href="index.html#home" class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-300 hover:text-[#BA9731] transition-colors mb-5">
+                <span>&larr; Back to Home</span>
+            </a>
+
+            <div class="max-w-3xl">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-[#BA9731]/35 mb-4">
+                    <span class="w-2 h-2 rounded-full bg-zitro-teal animate-pulse"></span>
+                    <span class="text-xs font-bold tracking-widest uppercase text-[#BA9731]">
+                        Booking App Inquiry
+                    </span>
+                </span>
+
+                <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-[1.15] mb-4">
+                    Upgrade Your Booking System &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#BA9731] to-teal-300">Request a Demo</span>
+                </h1>
+
+                <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+                    Explore our live Progressive Web Apps (PWAs) below, then share your business details and must-have features so we can prepare a tailored proposal and quote.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         3. MAIN INQUIRY WORKSPACE
+    ========================================================== -->
+    <main class="flex-1 py-14 lg:py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Maintenance / Upgrade Notice (Shown only if ESTIMATOR_ENABLED = false) -->
+            <div id="maintenance-panel" class="hidden max-w-2xl mx-auto bg-white rounded-3xl p-8 sm:p-10 border border-slate-200/90 shadow-soft text-center space-y-4">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-[#9A7A1E] bg-amber-50 border border-[#BA9731]/30 px-3.5 py-1.5 rounded-full">
+                    System Upgrade in Progress
+                </span>
+                <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-zitro-navy">
+                    Our Inquiry Form is Currently Being Upgraded
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                    We are currently updating our service packages. You can still reach out directly via email and we will respond with a tailored quote.
+                </p>
+                <div class="pt-3 flex flex-col sm:flex-row items-center justify-center gap-3">
+                    <a href="mailto:hello@zitrodigital.solutions?subject=App%20Inquiry%20-%20Zitro%20Digital%20Solutions" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-xl text-sm font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover transition-colors">
+                        Email Project Brief Directly &#8599;
+                    </a>
+                    <a href="index.html#portfolio" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-xl text-sm font-semibold text-zitro-navy bg-slate-100 hover:bg-slate-200 transition-colors">
+                        Browse Portfolio
+                    </a>
+                </div>
+            </div>
+
+            <!-- Active Inquiry Grid -->
+            <div id="estimator-workspace" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+                <!-- Left Column: Live Interactive Demos & Highlights -->
+                <div class="lg:col-span-5 bg-zitro-slate text-white border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-6 shadow-xl lg:sticky lg:top-28">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-zitro-teal">Live Interactive Demos</span>
+                        <h2 class="font-heading text-xl sm:text-2xl font-bold text-white mt-1">Try Our Apps Before You Inquire</h2>
+                        <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                            Click either link below to experience the live booking flow, interface, and mobile-first design.
+                        </p>
+                    </div>
+
+                    <div class="space-y-3">
+                        <a href="https://zitrodigital.github.io/dentalclinic/" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between p-4 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-[#BA9731]/60 transition-all">
+                            <div>
+                                <span class="text-[10px] font-bold uppercase tracking-widest text-teal-400">Live PWA Demo</span>
+                                <h3 class="font-heading font-bold text-base text-white group-hover:text-[#BA9731] transition-colors mt-0.5">Dental Clinic App</h3>
+                                <p class="text-xs text-slate-400 mt-0.5">Online booking, patient records &amp; scheduling</p>
+                            </div>
+                            <span class="text-slate-400 group-hover:text-[#BA9731] text-lg font-bold transition-colors">&#8599;</span>
+                        </a>
+
+                        <a href="https://zitrodigital.github.io/beautysalon/" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between p-4 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-[#BA9731]/60 transition-all">
+                            <div>
+                                <span class="text-[10px] font-bold uppercase tracking-widest text-teal-400">Live PWA Demo</span>
+                                <h3 class="font-heading font-bold text-base text-white group-hover:text-[#BA9731] transition-colors mt-0.5">Beauty Salon App</h3>
+                                <p class="text-xs text-slate-400 mt-0.5">Appointments, QR check-in &amp; multi-branch view</p>
+                            </div>
+                            <span class="text-slate-400 group-hover:text-[#BA9731] text-lg font-bold transition-colors">&#8599;</span>
+                        </a>
+                    </div>
+
+                    <div class="rounded-2xl bg-gradient-to-br from-slate-900 to-[#0D1322] border border-[#BA9731]/40 p-5 space-y-2.5 text-xs text-slate-300">
+                        <span class="text-[11px] font-bold uppercase tracking-widest text-[#BA9731] block">Why Businesses Choose Our PWAs</span>
+                        <div class="flex items-start gap-2.5">
+                            <span class="text-teal-400 font-bold">&#10003;</span>
+                            <span><strong>Zero App Store Hassle:</strong> Clients book straight from any browser or add the icon to their home screen.</span>
+                        </div>
+                        <div class="flex items-start gap-2.5">
+                            <span class="text-teal-400 font-bold">&#10003;</span>
+                            <span><strong>Low Maintenance:</strong> Powered by streamlined Google Sheets backends with no heavy monthly software bloat.</span>
+                        </div>
+                        <div class="flex items-start gap-2.5">
+                            <span class="text-teal-400 font-bold">&#10003;</span>
+                            <span><strong>Custom Branded:</strong> Tailored with your logo, colors, services, and booking rules.</span>
+                        </div>
+                    </div>
+
+                    <p class="text-[11px] text-slate-500">
+                        * Note: Live demos use sample data so your team can safely explore all features.
+                    </p>
+                </div>
+
+                <!-- Right Column: Structured App Inquiry Form -->
+                <div class="lg:col-span-7 bg-white text-zitro-navy rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200/90 shadow-soft">
+                    <div class="mb-6">
+                        <span class="text-xs font-bold uppercase tracking-wider text-zitro-blue">Inquiry Form</span>
+                        <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-zitro-navy mt-1">Tell Us About Your Business</h2>
+                    </div>
+
+                    <form id="zitro-inquiry-form" class="space-y-8">
+                        <!-- Honeypot spam trap (must stay hidden) -->
+                        <input type="text" id="hp-website" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+                        <!-- Hidden Source Tracking Field -->
+                        <input type="hidden" id="lead-source" value="Direct">
+
+                        <!-- 1. Basic Contact -->
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-2 border-b border-slate-200 pb-2">
+                                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-zitro-blue/10 text-xs font-bold text-zitro-blue">1</span>
+                                <h3 class="font-heading text-base font-bold text-zitro-navy">Basic Contact Information</h3>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div class="sm:col-span-2">
+                                    <label for="business-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                        Business Name *
+                                    </label>
+                                    <input type="text" id="business-name" required placeholder="e.g., BrightSmile Dental Clinic / Luxe Glow Salon" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
+                                </div>
+
+                                <div>
+                                    <label for="contact-person" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                        Contact Person *
+                                    </label>
+                                    <input type="text" id="contact-person" required placeholder="Full Name" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
+                                </div>
+
+                                <div>
+                                    <label for="contact-role" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                        Role *
+                                    </label>
+                                    <select id="contact-role" required class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
+                                        <option value="Owner">Owner</option>
+                                        <option value="Manager">Manager</option>
+                                        <option value="Front Desk">Front Desk</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="inquiry-email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                        Email Address *
+                                    </label>
+                                    <input type="email" id="inquiry-email" required placeholder="you@business.com" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
+                                </div>
+
+                                <div>
+                                    <label for="inquiry-mobile" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                        Mobile Number *
+                                    </label>
+                                    <input type="tel" id="inquiry-mobile" required placeholder="e.g., 0917-XXX-XXXX" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
+                                </div>
+
+                                <div class="sm:col-span-2">
+                                    <label for="inquiry-messenger" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                        Messenger Link <span class="text-slate-400 font-normal normal-case">(optional)</span>
+                                    </label>
+                                    <input type="text" id="inquiry-messenger" placeholder="e.g., m.me/yourpage or Facebook Profile URL" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2. Industry Profile -->
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-2 border-b border-slate-200 pb-2">
+                                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-zitro-blue/10 text-xs font-bold text-zitro-blue">2</span>
+                                <h3 class="font-heading text-base font-bold text-zitro-navy">Industry Profile</h3>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div class="sm:col-span-2">
+                                    <label for="industry-profile" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                        Select Your Industry *
+                                    </label>
+                                    <select id="industry-profile" required class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
+                                        <option value="Dental Clinic">Dental Clinic</option>
+                                        <option value="Beauty Salon / Spa">Beauty Salon / Spa</option>
+                                        <option value="Other Service Business">Other Service Business</option>
+                                    </select>
+                                </div>
+
+                                <!-- Conditional Input for Other Service Business -->
+                                <div id="other-business-wrapper" class="hidden sm:col-span-2">
+                                    <label for="other-business-type" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                        Please Specify Your Business *
+                                    </label>
+                                    <input type="text" id="other-business-type" placeholder="e.g., Barbershop, Vet Clinic, Auto Detailing, Sports Court" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3. Must-Have Features -->
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-2 border-b border-slate-200 pb-2">
+                                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-zitro-blue/10 text-xs font-bold text-zitro-blue">3</span>
+                                <h3 class="font-heading text-base font-bold text-zitro-navy">Must-Have Features</h3>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                                <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-zitro-blue/50 cursor-pointer transition-colors">
+                                    <input type="checkbox" name="features" value="Appointment Booking" checked class="w-4 h-4 rounded border-slate-300 text-zitro-blue focus:ring-0">
+                                    <span class="font-medium text-zitro-navy">Appointment Booking</span>
+                                </label>
+
+                                <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-zitro-blue/50 cursor-pointer transition-colors">
+                                    <input type="checkbox" name="features" value="QR Check-In" class="w-4 h-4 rounded border-slate-300 text-zitro-blue focus:ring-0">
+                                    <span class="font-medium text-zitro-navy">QR Check-In</span>
+                                </label>
+
+                                <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-zitro-blue/50 cursor-pointer transition-colors">
+                                    <input type="checkbox" name="features" value="SMS / Messenger Reminders" class="w-4 h-4 rounded border-slate-300 text-zitro-blue focus:ring-0">
+                                    <span class="font-medium text-zitro-navy">SMS / Messenger Reminders</span>
+                                </label>
+
+                                <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-zitro-blue/50 cursor-pointer transition-colors">
+                                    <input type="checkbox" name="features" value="Deposit / GCash Proof Upload" class="w-4 h-4 rounded border-slate-300 text-zitro-blue focus:ring-0">
+                                    <span class="font-medium text-zitro-navy">Deposit / GCash Proof Upload</span>
+                                </label>
+
+                                <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-zitro-blue/50 cursor-pointer transition-colors">
+                                    <input type="checkbox" name="features" value="Patient / Client History" class="w-4 h-4 rounded border-slate-300 text-zitro-blue focus:ring-0">
+                                    <span class="font-medium text-zitro-navy">Patient / Client History</span>
+                                </label>
+
+                                <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-zitro-blue/50 cursor-pointer transition-colors">
+                                    <input type="checkbox" name="features" value="Custom Branding" class="w-4 h-4 rounded border-slate-300 text-zitro-blue focus:ring-0">
+                                    <span class="font-medium text-zitro-navy">Custom Branding</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 4. Timeline & Budget Tier -->
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-2 border-b border-slate-200 pb-2">
+                                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-zitro-blue/10 text-xs font-bold text-zitro-blue">4</span>
+                                <h3 class="font-heading text-base font-bold text-zitro-navy">Timeline &amp; Budget Tier</h3>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="target-launch" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                        Target Launch *
+                                    </label>
+                                    <select id="target-launch" required class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
+                                        <option value="ASAP">ASAP</option>
+                                        <option value="Within 1 month">Within 1 month</option>
+                                        <option value="Exploring">Exploring</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="budget-range" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                        Estimated Budget Range *
+                                    </label>
+                                    <select id="budget-range" required class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
+                                        <option value="Under ₱15,000">Under &#8369;15,000 (Starter Setup)</option>
+                                        <option value="₱15,000 – ₱30,000">&#8369;15,000 &ndash; &#8369;30,000 (Standard PWA)</option>
+                                        <option value="₱30,000 – ₱60,000">&#8369;30,000 &ndash; &#8369;60,000 (Multi-Branch / Custom)</option>
+                                        <option value="₱60,000+ / Flexible">&#8369;60,000+ / Flexible</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 5. Demo Reference & Questions -->
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-2 border-b border-slate-200 pb-2">
+                                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-zitro-blue/10 text-xs font-bold text-zitro-blue">5</span>
+                                <h3 class="font-heading text-base font-bold text-zitro-navy">Demo Reference &amp; Questions</h3>
+                            </div>
+
+                            <div>
+                                <label for="demo-reference" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                    Which app demo did you like? *
+                                </label>
+                                <select id="demo-reference" required class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue">
+                                    <option value="Dental Clinic PWA">Dental Clinic PWA</option>
+                                    <option value="Beauty Salon PWA">Beauty Salon PWA</option>
+                                    <option value="Custom App / Both">Custom App / Both</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="inquiry-questions" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                                    Questions Before Our Call <span class="text-slate-400 font-normal normal-case">(optional)</span>
+                                </label>
+                                <textarea id="inquiry-questions" rows="3" placeholder="Let us know if you have any questions about setup, customization, training, or integrations..." class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-zitro-navy focus:outline-none focus:border-zitro-blue"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Status Feedback Alert -->
+                        <div id="inquiry-feedback" class="hidden rounded-xl p-4 text-sm font-medium"></div>
+
+                        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+                            <button type="submit" id="inquiry-submit-btn" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl text-base font-semibold text-white bg-zitro-blue hover:bg-zitro-blueHover shadow-md hover:shadow-lg transition-all">
+                                <span>Submit Inquiry</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </button>
+
+                            <a href="mailto:hello@zitrodigital.solutions?subject=App%20Inquiry%20-%20Zitro%20Digital%20Solutions" class="text-xs font-semibold text-slate-500 hover:text-zitro-blue transition-colors">
+                                Or email directly &#8599;
+                            </a>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- =========================================================
+         4. SLEEK DARK FOOTER (#060911)
+    ========================================================== -->
+    <footer class="bg-[#060911] text-slate-400 pt-14 pb-10 border-t border-slate-800/80 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pb-8 border-b border-slate-800/80">
+                <a href="index.html#home" class="flex items-center gap-3">
+                    <img src="logo.png" alt="Zitro Digital Solutions Logo" onerror="this.src='https://placehold.co/64x64/090D16/BA9731?text=Z'" class="h-8 w-8 object-contain rounded-lg">
+                    <div class="flex flex-col leading-none">
+                        <span class="font-heading font-extrabold text-base tracking-tight text-[#BA9731]">ZITRO DIGITAL</span>
+                        <span class="text-[9px] font-bold tracking-[0.22em] uppercase text-white mt-0.5">SOLUTIONS</span>
+                    </div>
+                </a>
+
+                <div class="flex flex-wrap items-center gap-6 text-xs sm:text-sm">
+                    <a href="index.html" class="hover:text-white transition-colors">Home</a>
+                    <a href="microsites.html" class="hover:text-white transition-colors">Microsites</a>
+                    <a href="product-shoots.html" class="hover:text-white transition-colors">Product Shoots</a>
+                    <a href="review.html" class="hover:text-white transition-colors">Leave a Review</a>
+                    <a href="inquiry_app.html" class="text-[#BA9731] font-semibold">App Inquiry</a>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 Zitro Digital Solutions. All rights reserved.</p>
+                <p>Crafted with care in the Philippines.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         5. JAVASCRIPT INTERACTIVITY + GOOGLE SHEETS SYNC
+    ========================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. QUICK MAINTENANCE TOGGLE
+            const ESTIMATOR_ENABLED = true;
+
+            // 2. YOUR DEPLOYED GOOGLE APPS SCRIPT WEB APP URL (/exec)
+            const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbywTVI747oI97yK3ZIHggf_EgSwDvoA7k_cvCBNQl4rkfRuio834i7B7je_ISQ_nKY/exec";
+
+            const estimatorWorkspace = document.getElementById('estimator-workspace');
+            const maintenancePanel = document.getElementById('maintenance-panel');
+
+            if (!ESTIMATOR_ENABLED) {
+                if (estimatorWorkspace) estimatorWorkspace.classList.add('hidden');
+                if (maintenancePanel) maintenancePanel.classList.remove('hidden');
+                return;
+            }
+
+            // 3. Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const hamburgerIcon = document.getElementById('hamburger-icon');
+            const closeIcon = document.getElementById('close-icon');
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    const isHidden = mobileMenu.classList.contains('hidden');
+                    mobileMenu.classList.toggle('hidden');
+                    if (hamburgerIcon) hamburgerIcon.classList.toggle('hidden', !isHidden);
+                    if (closeIcon) closeIcon.classList.toggle('hidden', isHidden);
+                });
+            }
+
+            // 4. Conditional "Other Service Business" Input
+            const industrySelect = document.getElementById('industry-profile');
+            const otherBusinessWrapper = document.getElementById('other-business-wrapper');
+            const otherBusinessInput = document.getElementById('other-business-type');
+            const demoRefSelect = document.getElementById('demo-reference');
+
+            function updateIndustryField() {
+                const isOther = industrySelect.value === 'Other Service Business';
+                otherBusinessWrapper.classList.toggle('hidden', !isOther);
+                otherBusinessInput.required = isOther;
+                if (!isOther) otherBusinessInput.value = '';
+
+                if (industrySelect.value === 'Dental Clinic') {
+                    demoRefSelect.value = 'Dental Clinic PWA';
+                } else if (industrySelect.value === 'Beauty Salon / Spa') {
+                    demoRefSelect.value = 'Beauty Salon PWA';
+                }
+            }
+
+            industrySelect.addEventListener('change', updateIndustryField);
+
+            // 5. Optional URL Pre-fill & Campaign Source Tracking
+            // Example: inquiry_app.html?app=dental&src=fb_reels
+            const urlParams = new URLSearchParams(window.location.search);
+            const appParam = (urlParams.get('app') || '').toLowerCase();
+            const srcParam = urlParams.get('src') || 'Direct';
+            document.getElementById('lead-source').value = srcParam;
+
+            if (appParam === 'dental') {
+                industrySelect.value = 'Dental Clinic';
+                demoRefSelect.value = 'Dental Clinic PWA';
+            } else if (appParam === 'salon') {
+                industrySelect.value = 'Beauty Salon / Spa';
+                demoRefSelect.value = 'Beauty Salon PWA';
+            }
+            updateIndustryField();
+
+            // 6. Google Sheets Form Submission
+            const inquiryForm = document.getElementById('zitro-inquiry-form');
+            const inquirySubmitBtn = document.getElementById('inquiry-submit-btn');
+            const inquiryFeedback = document.getElementById('inquiry-feedback');
+
+            if (inquiryForm) {
+                inquiryForm.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+
+                    const industryVal = industrySelect.value === 'Other Service Business'
+                        ? `Other: ${otherBusinessInput.value.trim()}`
+                        : industrySelect.value;
+
+                    const selectedFeatures = Array.from(document.querySelectorAll('input[name="features"]:checked'))
+                        .map(cb => cb.value)
+                        .join(', ');
+
+                    const contactCombined = [
+                        document.getElementById('inquiry-mobile').value.trim(),
+                        document.getElementById('inquiry-messenger').value.trim()
+                    ].filter(Boolean).join(' | ');
+
+                    const questionsVal = document.getElementById('inquiry-questions').value.trim();
+                    const businessNameVal = document.getElementById('business-name').value.trim();
+                    const contactPersonVal = document.getElementById('contact-person').value.trim();
+                    const contactRoleVal = document.getElementById('contact-role').value;
+                    const emailVal = document.getElementById('inquiry-email').value.trim();
+                    const mobileVal = document.getElementById('inquiry-mobile').value.trim();
+                    const messengerVal = document.getElementById('inquiry-messenger').value.trim();
+                    const targetLaunchVal = document.getElementById('target-launch').value;
+                    const budgetRangeVal = document.getElementById('budget-range').value;
+                    const demoRefVal = demoRefSelect.value;
+
+                    // Routes to "App Inquiries" tab in codegs_v2.txt without affecting "Project Inquiries"
+                    const payload = {
+                        type: "app_inquiry",
+                        website: document.getElementById('hp-website').value.trim(),
+                        submittedAt: new Date().toISOString(),
+                        source: document.getElementById('lead-source').value,
+                        businessName: businessNameVal,
+                        contactPerson: contactPersonVal,
+                        role: contactRoleVal,
+                        name: `${contactPersonVal} (${contactRoleVal}) - ${businessNameVal}`,
+                        email: emailVal,
+                        mobile: mobileVal,
+                        messenger: messengerVal,
+                        contact: contactCombined,
+                        industry: industryVal,
+                        demoReference: demoRefVal,
+                        service: `${industryVal} | Demo: ${demoRefVal}`,
+                        features: selectedFeatures || "None",
+                        addOns: selectedFeatures || "None",
+                        targetLaunch: targetLaunchVal,
+                        budgetRange: budgetRangeVal,
+                        estimatedBudget: budgetRangeVal,
+                        questions: questionsVal || "None",
+                        brief: `Target Launch: ${targetLaunchVal} | Questions: ${questionsVal || "None"}`,
+                        status: "New"
+                    };
+
+                    inquirySubmitBtn.disabled = true;
+                    inquirySubmitBtn.classList.add('opacity-70', 'cursor-not-allowed');
+                    inquirySubmitBtn.querySelector('span').textContent = "Submitting Inquiry...";
+
+                    try {
+                        await fetch(APPS_SCRIPT_URL, {
+                            method: "POST",
+                            mode: "no-cors",
+                            headers: { "Content-Type": "text/plain;charset=utf-8" },
+                            body: JSON.stringify(payload)
+                        });
+
+                        inquiryFeedback.className = "rounded-xl p-4 text-sm font-medium bg-teal-50 text-teal-800 border border-teal-200";
+                        inquiryFeedback.textContent = "Thank you! Your inquiry has been received. We will reach out shortly via email or Messenger to share a tailored proposal and schedule your walkthrough.";
+                        inquiryFeedback.classList.remove('hidden');
+                        inquiryForm.reset();
+                        updateIndustryField();
+                    } catch (err) {
+                        inquiryFeedback.className = "rounded-xl p-4 text-sm font-medium bg-rose-50 text-rose-800 border border-rose-200";
+                        inquiryFeedback.textContent = "Something went wrong while sending your inquiry. Please try again or email us directly.";
+                        inquiryFeedback.classList.remove('hidden');
+                    } finally {
+                        inquirySubmitBtn.disabled = false;
+                        inquirySubmitBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+                        inquirySubmitBtn.querySelector('span').textContent = "Submit Inquiry";
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
